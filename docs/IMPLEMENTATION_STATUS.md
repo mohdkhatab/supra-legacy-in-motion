@@ -15,9 +15,13 @@ Updated incrementally by Agent 01. Honest state only — items are marked done o
 - SEO: title/description/OG/Twitter, JSON-LD WebSite, robots.txt, sitemap.xml, favicon.
 
 ## In progress / pending at this checkpoint
-- Visual screenshot capture + e2e run (artifacts/reports/) — results recorded below when complete.
-- Deep hunt for MK1/MK2/MK3 direct GLBs (docs/ASSET_HUNT2.md) — user explicitly requested internet free models only; nothing self-made is used as a vehicle model anywhere (the aero SVG is an organisational illustration, labelled as such, not a car model).
-- Vercel deployment: vercel.json prepared; deploy requires a Vercel account token/login (none present in this environment).
+- Independent visual review (Agent 13 subagent) of captured screenshots — docs/QUALITY_REPORT.md.
+- Deep hunt for MK1/MK2/MK3 direct GLBs completed (docs/ASSET_HUNT2.md): **no unauthenticated redistributable GLB exists for any of the three**; MK2/MK3 CC-BY Sketchfab originals are login-gated (HTTP 401 verified). User-supplied downloads of those CC-BY files would be integrated immediately if provided.
+
+## Hosting
+- GitHub repo (public): https://github.com/mohdkhatab/supra-legacy-in-motion (`main` = source, `gh-pages` = production build). `vercel.json` committed; Vercel imports the repo directly.
+- Vercel temporary deployment (anonymous, claimed via claim URL): https://sonic-crystal-yb1u3m4.tmp.now — verified HTTP 200 for index, fonts and GLB assets at deploy time. Temporary deployments expire after 60 minutes unless claimed by signing in at the claim URL provided at deploy time; claim it to make it permanent under a free Vercel account.
+- GitHub Pages is built and enabled, but the account-level custom domain `stackio.me` (user-site CNAME; its DNS does not point to GitHub Pages) forces project pages to redirect to `stackio.me/<repo>/` which 404s. Removing that CNAME from the user-site Pages settings restores the working `mohdkhatab.github.io/supra-legacy-in-motion/` URL. Not changed without owner instruction.
 
 ## Known limitations (honest)
 1. **3D coverage 2/5 generations.** MK4 + MK5 have verified CC-BY GLBs. MK1: no redistributable model found anywhere. MK2/MK3: CC-BY Sketchfab listings exist but downloads are login-gated (Sketchfab API returns 401 without a token) and no verified direct mirror was found; BlenderKit has no free Supra MK1–MK3 (only a free MK5, already covered by a CC-BY model). MK1–MK3 are therefore photographic showcases, explicitly labelled. No unrelated/game-ripped model is substituted.
@@ -29,8 +33,10 @@ Updated incrementally by Agent 01. Honest state only — items are marked done o
 7. **Audio** is original synthesized garage ambience (WebAudio), labelled as such — not a Supra engine recording.
 8. Spec conflicts (PS vs hp vs DIN hp, MK3/MK4 year ranges, Final Edition counts) are documented in docs/AUTOMOTIVE_SOURCES.md §6 and never merged in the UI.
 
-## Test evidence
-- `npm run test` (unit data + HTML contract): see artifacts/reports after final run.
-- `npm run test:e2e`: artifacts/reports/e2e-results.json
-- `npm run test:visual`: artifacts/screenshots/ + artifacts/reports/visual-results.json
-- `npm run quality:score`: artifacts/reports/quality-score.json (evidence-based, not self-awarded)
+## Test evidence (final run, 2026-12-09)
+- `npm run test` (unit data + HTML contract): **passed** (57 buttons checked).
+- `npm run test:e2e`: **20/20 passed** — title, preloader, hero fallback honesty, rail navigation, paint label change, lighting preset, auto-rotate, MK4→MK5 switch, disabled MK1–MK3 controls, comparison (MK3 + printed units), lightbox open/close, timeline navigation, mobile menu, no 390px horizontal overflow, reduced-motion visibility, zero fatal console/page errors.
+- `npm run test:visual`: **26 screenshots, 0 failures** (desktop/mobile/tablet incl. genuine WebGL hero + showroom MK4/MK5 frames).
+- `npm run assets:validate`: **79/79 passed** (existence, sha256, JPEG/GLB magic, licences).
+- Paint recolour verified visually: MK4 red → Titanium Silver changed only the identified paint material.
+- `npm run quality:score`: **80/100** evidence-based — deductions are the missing MK1–MK3 models (−6), unverified-by-Lighthouse performance (−3), and partial lighting/scroll/showroom/responsive/SEO evidence. Not adjusted upward.

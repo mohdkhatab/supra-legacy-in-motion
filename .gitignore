@@ -8,3 +8,4 @@ artifacts/reports/*.json
 .netlify/
 .DS_Store
 *.local
+.vercel
