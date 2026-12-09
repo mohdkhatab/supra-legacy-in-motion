@@ -1,0 +1,28 @@
+{
+  "name": "supra-legacy-in-motion",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SUPRA — A Legacy in Motion. An independent enthusiast cinematic 3D showcase of five Toyota Supra generations. Not affiliated with Toyota Motor Corporation.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "node scripts/validate-assets.mjs --lint-only",
+    "test": "node tests/unit/data.test.mjs && node tests/unit/html.test.mjs",
+    "test:e2e": "node tests/e2e/smoke.mjs",
+    "test:visual": "node tests/visual/screenshots.mjs",
+    "assets:validate": "node scripts/validate-assets.mjs",
+    "assets:download": "node scripts/download-assets.mjs",
+    "assets:optimize": "node scripts/optimize-assets.mjs",
+    "quality:score": "node scripts/quality-score.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "lenis": "^1.1.14",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

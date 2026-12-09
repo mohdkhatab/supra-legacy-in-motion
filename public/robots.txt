@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Canonical origin: set after deployment (see README).

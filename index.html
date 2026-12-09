@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Toyota Supra — A Legacy in Motion | Interactive 3D Generations Showcase</title>
+<meta name="description" content="Explore five generations of the Toyota Supra through an immersive 3D automotive experience, interactive car models, history, photography, and specifications.">
+<meta name="theme-color" content="#080808">
+<!-- Canonical: set the production origin after deployment, e.g. <link rel="canonical" href="https://your-domain.example/"> -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="SUPRA — A Legacy in Motion">
+<meta property="og:description" content="Five generations. One extraordinary legacy. An interactive 3D journey through Toyota Supra history, 1978 to today.">
+<meta property="og:image" content="assets/images/mk5-red.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SUPRA — A Legacy in Motion">
+<meta name="twitter:description" content="Five generations of the Toyota Supra in interactive 3D. Engineering emotion since 1978.">
+<link rel="icon" href="assets/branding/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/images/mk4-hero.jpg" fetchpriority="high">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles/reset.css">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/typography.css">
+<link rel="stylesheet" href="styles/layout.css">
+<link rel="stylesheet" href="styles/navigation.css">
+<link rel="stylesheet" href="styles/hero.css">
+<link rel="stylesheet" href="styles/generations.css">
+<link rel="stylesheet" href="styles/showroom.css">
+<link rel="stylesheet" href="styles/gallery.css">
+<link rel="stylesheet" href="styles/animations.css">
+<link rel="stylesheet" href="styles/accessibility.css">
+<link rel="stylesheet" href="styles/responsive.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"SUPRA — A Legacy in Motion","description":"An independent enthusiast showcase of five Toyota Supra generations with interactive 3D models, photography and verified specifications.","inLanguage":"en"}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- 01 Preloader (genuine progress: fonts + poster + hero model + HDRI) -->
+<div class="preloader" id="preloader" role="status" aria-label="Loading the Supra experience">
+  <div class="pre-inner">
+    <div class="pre-brand" aria-hidden="true">SUPR<span>A</span></div>
+    <p class="pre-sub">Initializing the legend · Loading automotive experience</p>
+    <div class="pre-bar" aria-hidden="true"><i id="preBarFill"></i></div>
+    <div class="pre-meta"><span id="preStatus">STARTING SYSTEMS…</span><span id="prePct">0%</span></div>
+    <button class="pre-skip" id="preSkip" type="button">Skip — enter the exhibition</button>
+  </div>
+</div>
+
+<!-- 02 Floating glass navigation -->
+<header class="nav" id="siteNav">
+  <a class="brand" href="#hero" aria-label="Supra — back to top">SUPR<span>A</span><small>A Legacy in Motion</small></a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#heritage" data-nav="heritage">Heritage</a>
+    <a href="#generations" data-nav="generations">Generations</a>
+    <a href="#showroom" data-nav="showroom">Showroom</a>
+    <a href="#engine" data-nav="engine">Performance</a>
+    <a href="#gallery" data-nav="gallery">Gallery</a>
+  </nav>
+  <div class="nav-controls">
+    <button class="icon-btn" id="soundToggle" type="button" aria-pressed="false" aria-label="Toggle original synthesized garage sound design (off by default)">SOUND</button>
+    <label class="quality-wrap"><span>Graphics</span>
+      <select id="qualitySelect" aria-label="Graphics quality">
+        <option value="auto">Auto</option><option value="ultra">Ultra</option><option value="high">High</option><option value="balanced">Balanced</option><option value="lite">Lite</option>
+      </select>
+    </label>
+    <a class="btn btn-primary" href="#showroom" style="min-height:44px">Explore 3D</a>
+    <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">MENU</button>
+  </div>
+</header>
+<nav class="mobile-menu glass" id="mobileMenu" aria-label="Mobile navigation">
+  <a href="#heritage">Heritage <span>→</span></a><a href="#generations">Generations <span>→</span></a>
+  <a href="#mk1">MK1 · 1978–81 <span>→</span></a><a href="#mk2">MK2 · 1981–86 <span>→</span></a>
+  <a href="#mk3">MK3 · 1986–93 <span>→</span></a><a href="#mk4">MK4 · 1993–2002 <span>→</span></a>
+  <a href="#mk5">MK5 · 2019– <span>→</span></a><a href="#showroom">3D Showroom <span>→</span></a>
+  <a href="#compare">Compare <span>→</span></a><a href="#timeline">Timeline <span>→</span></a>
+</nav>
+
+<!-- 05 Floating generation selector -->
+<nav class="gen-rail glass" id="genRail" aria-label="Supra generations">
+  <span class="rail-label">GENERATIONS</span>
+  <button type="button" data-goto="mk1">01<small>MK1</small></button>
+  <button type="button" data-goto="mk2">02<small>MK2</small></button>
+  <button type="button" data-goto="mk3">03<small>MK3</small></button>
+  <button type="button" data-goto="mk4">04<small>MK4</small></button>
+  <button type="button" data-goto="mk5">05<small>MK5</small></button>
+  <button type="button" data-goto="special-editions">SE<small>EDT</small></button>
+</nav>
+
+<main id="main">
+<!-- 03 Full-screen 3D hero -->
+<section class="hero" id="hero" aria-label="Supra hero">
+  <img class="hero-poster" id="heroPoster" src="assets/images/mk4-hero.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+  <div class="hero-word big-word" aria-hidden="true"><span class="fill" data-split>SUPRA</span></div>
+  <div class="hero-canvas-wrap" id="heroCanvasWrap" data-scrollcam>
+    <canvas id="heroCanvas" aria-label="Interactive 3D Toyota Supra MK4 model. Use the showroom section for full controls."></canvas>
+  </div>
+  <div class="hero-redline" aria-hidden="true"></div><div class="hero-floor" aria-hidden="true"></div>
+  <p class="chip hero-loading" id="heroLoading" role="status">Loading MK4 3D model…</p>
+  <div class="glass hero-fallback-note" id="heroFallback" hidden>
+    <strong>Interactive 3D is unavailable on this device or connection.</strong><br>
+    You are viewing the photographic exhibition — every generation, specification and gallery below remains fully available.
+  </div>
+  <div class="hero-content">
+    <h1>SUPRA — A Legacy in Motion</h1>
+    <p class="hero-kicker" data-reveal>A Legacy<br>in <em>Motion.</em></p>
+    <p class="hero-desc" data-reveal>Five generations of unmistakable design, engineering passion, and automotive heritage — from the 1978 Celica Supra to the GR Supra.</p>
+    <div class="hero-ctas" data-reveal>
+      <a class="btn btn-primary" href="#heritage">Explore the Legacy</a>
+      <a class="btn btn-ghost" href="#showroom">Enter 3D Showroom</a>
+    </div>
+    <div class="hero-meta" data-reveal>
+      <span class="chip"><b>05</b> Generations</span><span class="chip">Est. <b>1978</b></span><span class="chip">Engineering emotion since 1978</span>
+    </div>
+  </div>
+  <p class="hero-hint" aria-hidden="true">Scroll</p>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack">
+  <span>1978 <b>Celica Supra</b></span><span>1981 <b>A60</b></span><span>1986 <b>A70</b></span><span>1993 <b>A80 · 2JZ-GTE</b></span><span>2019 <b>GR Supra</b></span>
+  <span>1978 <b>Celica Supra</b></span><span>1981 <b>A60</b></span><span>1986 <b>A70</b></span><span>1993 <b>A80 · 2JZ-GTE</b></span><span>2019 <b>GR Supra</b></span>
+</div></div>
+
+<!-- 04 Introduction -->
+<section id="heritage">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Heritage · Est. 1978</p>
+      <h2>Engineering<br>emotion.</h2>
+      <p class="lede">In 1978 Toyota stretched its Celica coupe, dropped in a six-cylinder engine, and created something new: a grand tourer with a sports car\'s heartbeat. That idea — refined through five generations — became the Supra.</p>
+      <p>Each chapter answered the same question differently. MK1 invented the formula. MK2 sharpened it with independent rear suspension. MK3 claimed independence with turbocharging. MK4 perfected it with sequential twin turbos. MK5 returned it to the world with GR precision. This exhibition follows that arc — in photography, verified specifications and, where properly licensed models exist, interactive 3D.</p>
+    </div>
+    <div class="stat-nums">
+      <div class="stat" data-reveal><p class="n"><span data-count="5">0</span></p><p>Generations</p></div>
+      <div class="stat" data-reveal><p class="n"><span data-count="1978">0</span></p><p>First year</p></div>
+      <div class="stat" data-reveal><p class="n"><span data-count="320">0</span> <span style="font-size:.4em">HP</span></p><p>MK4 US Turbo · 2JZ-GTE</p></div>
+      <div class="stat" data-reveal><p class="n"><span data-count="382">0</span> <span style="font-size:.4em">HP</span></p><p>MK5 US 3.0 · 2021+</p></div>
+    </div>
+    <p class="caption" style="margin-top:1rem">Power figures are market- and year-specific (see each generation). Total Supra production Apr 1978–Jul 2002: 593,337 units, as stated by Toyota UK Magazine — see sources in the footer credits.</p>
+  </div>
+</section>
+
+<!-- 05/06-10 Generation selector + showcases -->
+<section id="generations" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow muted">02 — The Collection</p>
+      <h2>Choose your era</h2>
+      <p>Five distinct chapters, one continuous story. Select a generation to enter its cinematic showcase.</p>
+    </div>
+    <div class="gen-cards">
+      <button class="gen-card" type="button" data-goto="mk1" style="--gen-accent:var(--mk1)"><img src="assets/images/mk1-hero.jpg" alt="1979 Toyota Celica Supra Mk I" width="800" height="600" loading="lazy"><div><p class="num">01</p><h3>MK1</h3><p>A40/A50 · 1978–1981</p></div></button>
+      <button class="gen-card" type="button" data-goto="mk2" style="--gen-accent:var(--mk2)"><img src="assets/images/mk2-hero.jpg" alt="Toyota Celica Supra A60" width="800" height="600" loading="lazy"><div><p class="num">02</p><h3>MK2</h3><p>A60 · 1981–1986</p></div></button>
+      <button class="gen-card" type="button" data-goto="mk3" style="--gen-accent:var(--mk3)"><img src="assets/images/mk3-hero.jpg" alt="Toyota Supra A70" width="800" height="600" loading="lazy"><div><p class="num">03</p><h3>MK3</h3><p>A70 · 1986–1993</p></div></button>
+      <button class="gen-card" type="button" data-goto="mk4" style="--gen-accent:var(--mk4)"><img src="assets/images/mk4-hero.jpg" alt="Toyota Supra A80 RZ" width="800" height="600" loading="lazy"><div><p class="num">04</p><h3>MK4</h3><p>A80 · 1993–2002</p></div></button>
+      <button class="gen-card" type="button" data-goto="mk5" style="--gen-accent:var(--mk5)"><img src="assets/images/mk5-hero.jpg" alt="Toyota GR Supra A90" width="800" height="600" loading="lazy"><div><p class="num">05</p><h3>MK5</h3><p>A90/J29 · 2019–</p></div></button>
+    </div>
+  </div>
+</section>
+
+<!-- MK1 -->
+<article class="generation" id="mk1" data-gen="mk1" aria-labelledby="mk1-title">
+  <div class="wrap grid-2">
+    <div data-reveal>
+      <p class="gen-num" aria-hidden="true">01</p>
+      <p class="eyebrow" style="color:var(--mk1)">Generation 01 · A40 / A50 · 1978–1981</p>
+      <h2 id="mk1-title">The Beginning</h2>
+      <h3 style="font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:1.6rem">Toyota Celica Supra</h3>
+      <p style="margin-top:1rem">Born as the flagship of the Celica family, the first Supra stretched the Celica coupe over a longer wheelbase, added a six-cylinder heart and a liftback silhouette — and quietly announced that Toyota\'s sports coupe would be defined by its engine as much as its shape.</p>
+      <div class="spec-strip" style="margin:1.2rem 0"><span class="chip">Prod. <b>Apr 1978–Jun 1981</b></span><span class="chip">US 1981 5M-E · <b>116 hp</b></span><span class="chip">RWD · Inline-six</span></div>
+      <ul class="facts"><li>A50 liftback and A40 coupe bodies on a stretched Celica platform</li><li>First Supra offered with a 2.0-litre inline-six in Japan (125 PS, secondary listing)</li><li>US cars: 2.6-litre 4M-E (110 hp, 1979), then 2.8-litre 5M-E</li></ul>
+      <p class="gen-3d-note" style="margin-top:1.2rem"><b>Photographic showcase.</b> No redistributable interactive 3D model exists for MK1 under a suitable licence — see Known Limitations in the footer. This section uses licensed photography instead; no unrelated model is substituted.</p>
+    </div>
+    <div class="gen-side" data-reveal>
+      <figure class="gen-media light-sweep"><img src="assets/images/mk1-hero.jpg" alt="1979 Toyota Celica Supra Mk I coupe, front three-quarter view" width="1920" height="1080" loading="lazy" data-parallax>
+      <figcaption>Photo: Sicnag — CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:1979_Toyota_Celica_Supra_Mk_I_Coupe_(23155184553).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+      <table class="spec-table"><thead><tr><th>Engine (labelled)</th><th>Market / years</th><th>Power as printed</th></tr></thead><tbody>
+      <tr><td>M-EU 2.0 inline-six</td><td>Japan, 1978–81</td><td>125 PS [secondary]</td></tr>
+      <tr><td>4M-E 2.6 inline-six EFI</td><td>USA, 1979 MY</td><td>110 hp</td></tr>
+      <tr><td>5M-E 2.8 inline-six EFI</td><td>1981 listing</td><td>116 hp · 145 lb-ft</td></tr></tbody></table>
+    </div>
+  </div>
+</article>
+
+<!-- MK2 -->
+<article class="generation" id="mk2" data-gen="mk2" aria-labelledby="mk2-title">
+  <div class="wrap grid-2">
+    <div class="gen-side" data-reveal>
+      <figure class="gen-media light-sweep"><img src="assets/images/mk2-hero.jpg" alt="1985 Toyota Celica Supra A60 with pop-up headlamps" width="1920" height="1080" loading="lazy" data-parallax>
+      <figcaption>Photo: Ddoherty958 — CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:1985_Toyota_Celica_Supra_Stormont.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+      <table class="spec-table"><thead><tr><th>Engine (labelled)</th><th>Market / years</th><th>Power as printed</th></tr></thead><tbody>
+      <tr><td>5M-GE 2.8 DOHC</td><td>USA, 1982 MY launch</td><td>145 hp</td></tr>
+      <tr><td>5M-GE 2.8 DOHC</td><td>USA, by 1985</td><td>161 hp</td></tr>
+      <tr><td>5M-GEU 2.8 DOHC</td><td>Japan, 1981 launch</td><td>170 PS [secondary]</td></tr></tbody></table>
+    </div>
+    <div data-reveal>
+      <p class="gen-num" aria-hidden="true">02</p>
+      <p class="eyebrow" style="color:var(--mk2)">Generation 02 · A60 · 1981–1986</p>
+      <h2 id="mk2-title">The Evolution</h2>
+      <h3 style="font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:1.6rem">Toyota Celica Supra</h3>
+      <p style="margin-top:1rem">The A60 kept the long-nose formula and sharpened everything: independent rear suspension debuting on a Supra, pop-up headlamps, an L-type luxury / P-type performance split, and a chassis praised for Lotus-influenced tuning.</p>
+      <div class="spec-strip" style="margin:1.2rem 0"><span class="chip">Prod. <b>Jul 1981–Dec 1985</b></span><span class="chip">Wheelbase <b>2,614 mm</b></span><span class="chip">RWD · IRS</span></div>
+      <ul class="facts"><li>Independent rear suspension debuts on Supra</li><li>Car and Driver "10 Best" honours, 1983–84 (per Toyota retrospective)</li><li>Turbo variants existed in select markets — no single verified figure is quoted here</li></ul>
+      <p class="gen-3d-note" style="margin-top:1.2rem"><b>Photographic showcase.</b> A CC-BY A60 listing exists on Sketchfab but is login-gated with no verified direct file — it is not redistributed here. See the asset documentation.</p>
+    </div>
+  </div>
+</article>
+
+<!-- MK3 -->
+<article class="generation" id="mk3" data-gen="mk3" aria-labelledby="mk3-title">
+  <div class="wrap grid-2">
+    <div data-reveal>
+      <p class="gen-num" aria-hidden="true">03</p>
+      <p class="eyebrow" style="color:var(--mk3)">Generation 03 · A70 · 1986–1993</p>
+      <h2 id="mk3-title">The Independence</h2>
+      <h3 style="font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:1.6rem">Toyota Supra</h3>
+      <p style="margin-top:1rem">No longer a Celica. The A70 became its own car — wider, heavier, more GT than muscle car — and ushered in the turbocharged 7M-GTE era in world markets and the twin-turbo 1JZ-GTE in Japan. It was also the first Supra with ABS.</p>
+      <div class="spec-strip" style="margin:1.2rem 0"><span class="chip">Prod. <b>Feb 1986–Apr 1993</b></span><span class="chip">US Turbo · <b>230 hp</b></span><span class="chip">Japan 1JZ · <b>280 PS</b></span></div>
+      <ul class="facts"><li>First Supra engineered as a distinct model line</li><li>First US-market Toyota available with both turbo and ABS (1987)</li><li>Japan Turbo A (1988): Group A homologation special, 270 bhp as printed by Toyota UK</li></ul>
+      <p class="gen-3d-note" style="margin-top:1.2rem"><b>Photographic showcase.</b> No redistributable direct-download A70 GLB under a suitable licence was verified; candidates were login-gated or game-derived and were rejected. See asset documentation.</p>
+    </div>
+    <div class="gen-side" data-reveal>
+      <figure class="gen-media light-sweep"><img src="assets/images/mk3-hero.jpg" alt="Toyota Supra A70 pre-facelift liftback" width="1920" height="1080" loading="lazy" data-parallax>
+      <figcaption>Photo: Alexander-93 — CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Toyota_Supra_(A70,_pre-facelift)_1X7A2556.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+      <table class="spec-table"><thead><tr><th>Engine (labelled)</th><th>Market / years</th><th>Power as printed</th></tr></thead><tbody>
+      <tr><td>7M-GTEU 3.0 Turbo</td><td>Japan, Feb 1986 launch</td><td>230 PS net</td></tr>
+      <tr><td>7M-GE 3.0</td><td>USA, 1987+</td><td>200 hp · 196 lb-ft</td></tr>
+      <tr><td>7M-GTE 3.0 Turbo</td><td>USA, 1987+</td><td>230 hp · 246 lb-ft</td></tr>
+      <tr><td>1JZ-GTE 2.5 Twin Turbo</td><td>Japan, from Aug 1990</td><td>280 PS [secondary]</td></tr></tbody></table>
+    </div>
+  </div>
+</article>
+
+<!-- MK4 -->
+<article class="generation" id="mk4" data-gen="mk4" aria-labelledby="mk4-title">
+  <div class="wrap grid-2">
+    <div class="gen-side" data-reveal>
+      <figure class="gen-media light-sweep"><img src="assets/images/mk4-hero.jpg" alt="1993 Toyota Supra RZ (A80) front three-quarter view" width="1920" height="1080" loading="lazy" data-parallax>
+      <figcaption>Photo: TTTNIS — CC0 (public domain dedication) · <a href="https://commons.wikimedia.org/wiki/File:1993_Toyota_Supra_RZ.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+      <table class="spec-table"><thead><tr><th>Engine (labelled)</th><th>Market / years</th><th>Power as printed</th></tr></thead><tbody>
+      <tr><td>2JZ-GE 3.0</td><td>USA, 1994–98 MY</td><td>220 hp</td></tr>
+      <tr><td>2JZ-GTE 3.0 Turbo</td><td>USA, 1994–98 MY</td><td>320 hp · 315 lb-ft</td></tr>
+      <tr><td>2JZ-GTE 3.0 Turbo</td><td>Japan, from May 1993</td><td>280 PS net</td></tr>
+      <tr><td>2JZ-GE 3.0 (SZ)</td><td>Japan, 1993 launch</td><td>225 PS</td></tr></tbody></table>
+    </div>
+    <div data-reveal>
+      <p class="gen-num" aria-hidden="true">04</p>
+      <p class="eyebrow" style="color:var(--mk4)">Generation 04 · A80 / JZA80 · 1993–2002</p>
+      <h2 id="mk4-title">The Icon</h2>
+      <h3 style="font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:1.6rem">Toyota Supra</h3>
+      <p style="margin-top:1rem">The A80 is the Supra the world remembers: a sequential twin-turbocharged 2JZ-GTE, Toyota\'s first six-speed manual in a top-spec turbo, and bodywork honed in the wind tunnel. Introduced in 1993, it became an engineering benchmark — and later a global tuning icon.</p>
+      <div class="spec-strip" style="margin:1.2rem 0"><span class="chip">Prod. <b>May 1993–Aug 2002</b></span><span class="chip">US Turbo · <b>320 hp</b></span><span class="chip">6-speed manual</span></div>
+      <ul class="facts"><li>Sequential twin-turbo 2JZ-GTE with iron block</li><li>US 6-speed manual had a one-year hiatus for 1996</li><li>Japan RZ/GZ rated 280 PS net under the period voluntary limit</li></ul>
+      <p style="margin-top:1.2rem"><button class="btn btn-primary" type="button" data-showroom-gen="mk4">View MK4 in 3D Showroom</button></p>
+      <p class="caption">Interactive model: “Toyota Supra MK IV (1994)” by Martin Trafas, CC BY 4.0 — full credit in footer.</p>
+    </div>
+  </div>
+</article>
+
+<!-- MK5 -->
+<article class="generation" id="mk5" data-gen="mk5" aria-labelledby="mk5-title">
+  <div class="wrap grid-2">
+    <div data-reveal>
+      <p class="gen-num" aria-hidden="true">05</p>
+      <p class="eyebrow">Generation 05 · A90 / J29 · 2019–Present</p>
+      <h2 id="mk5-title">The Return</h2>
+      <h3 style="font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:1.6rem">Toyota GR Supra</h3>
+      <p style="margin-top:1rem">After a seventeen-year absence, the Supra returned as a GR-badged sports car: turbocharged inline-six power, a rear-drive chassis developed with GR involvement, and — from US model year 2023 — an available six-speed intelligent manual.</p>
+      <div class="spec-strip" style="margin:1.2rem 0"><span class="chip">Debut <b>Jan 2019</b></span><span class="chip">US 2021+ · <b>382 hp</b></span><span class="chip">6MT from MY2023</span></div>
+      <ul class="facts"><li>Developed with Gazoo Racing involvement, including Nürburgring validation</li><li>2.0-litre four-cylinder model added for the US from 2021 (255 hp)</li><li>Europe specification printed separately: 340 DIN hp (not merged with US hp)</li></ul>
+      <p style="margin-top:1.2rem"><button class="btn btn-primary" type="button" data-showroom-gen="mk5">View MK5 in 3D Showroom</button></p>
+      <p class="caption">Interactive model: “Toyota Supra” by Jiaxing, modified from thelightning — CC BY 4.0, double attribution in footer.</p>
+    </div>
+    <div class="gen-side" data-reveal>
+      <figure class="gen-media light-sweep"><img src="assets/images/mk5-hero.jpg" alt="Toyota GR Supra SZ-R (A90) studio view" width="1920" height="1080" loading="lazy" data-parallax>
+      <figcaption>Photo: Tokumeigakarinoaoshima — CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Toyota_GR_Supra_SZ-R_(3BA-DB82-ZSRW).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+      <table class="spec-table"><thead><tr><th>Engine (labelled)</th><th>Market / years</th><th>Power as printed</th></tr></thead><tbody>
+      <tr><td>B58 3.0 Turbo</td><td>USA, 2020 MY</td><td>335 hp · 365 lb-ft</td></tr>
+      <tr><td>B58 3.0 Turbo</td><td>USA, 2021+</td><td>382 hp · 368 lb-ft</td></tr>
+      <tr><td>B48 2.0 Turbo</td><td>USA, 2021+</td><td>255 hp · 295 lb-ft</td></tr>
+      <tr><td>B58 3.0 Turbo</td><td>Europe (as printed)</td><td>340 DIN hp · 500 Nm</td></tr></tbody></table>
+    </div>
+  </div>
+</article>
+
+<!-- 11 Special editions -->
+<section id="special-editions">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow muted">Variants of the fifth generation</p>
+      <h2>Special editions</h2>
+      <p>Verified, market-specific editions of the MK5 — each with its own allocation and specification. US and global Final Editions are distinct packages and are listed separately.</p>
+    </div>
+    <div class="edition-grid" id="editionGrid"></div>
+    <noscript><p>Special-edition details require JavaScript. Verified editions: 2020 Launch (US), A91 (2021, US 1,000), A91-CF (2022, US 600), A91-MT (2023 MY, US 500), 45th Anniversary (2024 MY, US 900), global A90 Final Edition (300 worldwide), US MkV Final Edition (2026 MY).</p></noscript>
+  </div>
+</section>
+
+<!-- 12/13 Showroom + configurator -->
+<section id="showroom">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Interactive exhibition</p>
+      <h2>360° Showroom</h2>
+      <p>Rotate, zoom and configure properly licensed MK4 and MK5 models in a virtual studio. Drag to orbit, scroll or pinch to zoom. Generations without a redistributable model are shown photographically elsewhere in this exhibition — controls here only operate on geometry that truly exists.</p>
+    </div>
+    <div class="showroom-stage" id="showroomStage" data-reveal>
+      <img class="showroom-poster" id="showroomPoster" src="assets/images/mk5-red.jpg" alt="Toyota GR Supra poster image shown until the 3D model loads" width="1920" height="1080" loading="lazy">
+      <canvas id="showroomCanvas" aria-label="Interactive 3D showroom. Drag to rotate the selected Supra model."></canvas>
+      <div class="showroom-status">
+        <span class="chip" id="showroomModelLabel">MK4 · A80</span>
+        <span class="chip" id="showroomLoading" role="status">Loading showroom…</span>
+      </div>
+      <div class="glass hero-fallback-note" id="showroomFallback" hidden style="position:absolute">
+        <strong>3D showroom unavailable here.</strong><br>Your browser or device could not start WebGL, or the model failed to load. The photographic exhibition below is unaffected.
+      </div>
+    </div>
+
+    <div class="showroom-panel glass" data-reveal>
+      <div>
+        <p class="panel-title" id="modelLabelTitle">Model</p>
+        <div class="seg" role="group" aria-labelledby="modelLabelTitle" id="modelSeg">
+          <button type="button" data-model-gen="mk4" aria-pressed="true">MK4 · A80</button>
+          <button type="button" data-model-gen="mk5" aria-pressed="false">MK5 · A90</button>
+          <button type="button" data-model-gen="mk1" aria-disabled="true" disabled title="No redistributable MK1 model">MK1</button>
+          <button type="button" data-model-gen="mk2" aria-disabled="true" disabled title="No redistributable MK2 model file">MK2</button>
+          <button type="button" data-model-gen="mk3" aria-disabled="true" disabled title="No redistributable MK3 model file">MK3</button>
+        </div>
+        <p class="model-note">Disabled generations have no legally redistributable GLB (see asset documentation). Their showcases above are photographic.</p>
+      </div>
+      <div>
+        <p class="panel-title">Paint — visualisation presets</p>
+        <div class="swatches" id="paintSwatches" data-paint role="group" aria-label="Paint colours"></div>
+        <p class="paint-name" id="paintName">Original model paint</p>
+        <p class="panel-title" style="margin-top:1rem">Finish</p>
+        <div class="seg" id="finishSeg" role="group" aria-label="Paint finish">
+          <button type="button" data-finish="glossy" aria-pressed="true">Glossy</button>
+          <button type="button" data-finish="metallic" aria-pressed="false">Metallic</button>
+          <button type="button" data-finish="matte" aria-pressed="false">Matte</button>
+        </div>
+      </div>
+      <div>
+        <p class="panel-title">Studio lighting</p>
+        <div class="seg" id="lightingSeg" role="group" aria-label="Lighting environment">
+          <button type="button" data-lighting="studio" aria-pressed="true">Studio Black</button>
+          <button type="button" data-lighting="daylight" aria-pressed="false">Daylight</button>
+          <button type="button" data-lighting="neon" aria-pressed="false">Neon Garage</button>
+        </div>
+        <p class="panel-title" style="margin-top:1rem">Camera views</p>
+        <div class="seg" id="viewSeg" role="group" aria-label="Camera preset views">
+          <button type="button" data-view="front">Front</button><button type="button" data-view="rear">Rear</button>
+          <button type="button" data-view="left">Left</button><button type="button" data-view="right">Right</button>
+          <button type="button" data-view="front34">Front ¾</button><button type="button" data-view="rear34">Rear ¾</button>
+          <button type="button" data-view="wheel">Wheel</button>
+        </div>
+      </div>
+      <div>
+        <p class="panel-title">Controls</p>
+        <div class="panel-actions">
+          <button class="icon-btn" type="button" id="autoRotateToggle" aria-pressed="false">AUTO-ROTATE</button>
+          <button class="icon-btn" type="button" id="headlightToggle" aria-pressed="false" hidden>HEADLIGHTS</button>
+          <button class="icon-btn" type="button" id="resetCam">RESET CAMERA</button>
+          <button class="icon-btn" type="button" id="fullscreenBtn">FULLSCREEN</button>
+          <button class="icon-btn" type="button" id="screenshotBtn">SCREENSHOT</button>
+        </div>
+        <p class="panel-title" style="margin-top:1rem">Graphics quality</p>
+        <div class="seg" id="qualitySeg" role="group" aria-label="Graphics quality">
+          <button type="button" data-quality="auto" aria-pressed="true">Auto</button><button type="button" data-quality="ultra">Ultra</button>
+          <button type="button" data-quality="high">High</button><button type="button" data-quality="balanced">Balanced</button><button type="button" data-quality="lite">Lite</button>
+        </div>
+        <p class="model-note" id="qualityNote">Auto selects from device capability and live frame rate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 Engine & performance -->
+<section id="engine">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Performance engineering</p>
+      <h2>Engines that<br>defined eras</h2>
+      <p>Two engines carry the legend: the iron-block 2JZ-GTE of the MK4 and the turbocharged B58 of the GR Supra. Figures below are the labelled US specifications; other markets differ (see generation sections).</p>
+    </div>
+    <div class="engine-grid">
+      <article class="engine-card" data-reveal>
+        <figure><img src="assets/engines/mk4-engine.jpg" alt="Toyota Supra MK4 engine bay" width="1600" height="1000" loading="lazy">
+        <figcaption>MK4 engine bay (CC0, Aethonatic via Wikimedia Commons) · tuned 2JZ-GTE detail in gallery</figcaption></figure>
+        <div class="engine-body">
+          <p class="eyebrow" style="color:var(--mk4)">MK4 · A80 · 1994–1998 US MY</p>
+          <h3 style="font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:2rem">2JZ-GTE</h3>
+          <p>3.0-litre inline-six, DOHC, sequential twin-turbocharged. The cast-iron block and over-engineered bottom end made it one of the most durable high-output engines of its era.</p>
+          <div class="engine-nums">
+            <div><p class="num"><span data-count="320">0</span><span> HP</span></p><small>US Turbo</small></div>
+            <div><p class="num"><span data-count="315">0</span><span> LB-FT</span></p><small>US Turbo torque</small></div>
+            <div><p class="num"><span data-count="6">0</span><span> SPEED</span></p><small>Manual option</small></div>
+          </div>
+          <div class="blueprint" aria-hidden="true">FIG. 2JZ — ILLUSTRATIVE SCHEMATIC ONLY<br>○ turbocharger · ○ intercooler · ○ sequential control<br>Not an engineering drawing. No internal dimensions are claimed.</div>
+        </div>
+      </article>
+      <article class="engine-card" data-reveal>
+        <figure><img src="assets/engines/b58.jpg" alt="Toyota GR Supra B58 engine" width="1600" height="1000" loading="lazy">
+        <figcaption>GR Supra B58 engine (CC BY-SA 4.0, Pixelatedfacealex via Wikimedia Commons)</figcaption></figure>
+        <div class="engine-body">
+          <p class="eyebrow">MK5 · A90 · 2021+ US MY</p>
+          <h3 style="font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:2rem">B58 3.0 Turbo</h3>
+          <p>3.0-litre inline-six, turbocharged. Uprated for 2021 with a larger turbocharger and higher outputs; paired with an 8-speed automatic or, from MY2023, a six-speed iMT manual.</p>
+          <div class="engine-nums">
+            <div><p class="num"><span data-count="382">0</span><span> HP</span></p><small>US 2021+</small></div>
+            <div><p class="num"><span data-count="368">0</span><span> LB-FT</span></p><small>US torque</small></div>
+            <div><p class="num"><span data-count="3">0</span><span>.0 L</span></p><small>Displacement</small></div>
+          </div>
+          <div class="blueprint" aria-hidden="true">FIG. B58 — ILLUSTRATIVE SCHEMATIC ONLY<br>○ turbocharger · ○ direct injection · ○ 6MT iMT (MY2023+)<br>Not an engineering drawing.</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 15 Aerodynamic breakdown -->
+<section id="aerodynamics">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow muted">Design breakdown</p>
+      <h2>Dissecting<br>the silhouette</h2>
+      <p>Tap a numbered marker to inspect each design element. Airflow lines are an artistic visualisation only — not a scientifically validated simulation — and no drag coefficient is claimed.</p>
+    </div>
+    <div class="aero-stage" id="aeroStage" data-reveal>
+      <div class="aero-svg-wrap">
+      <svg class="aero-svg" viewBox="0 0 900 320" role="img" aria-label="Stylised sports-coupe side profile illustration with airflow lines. Artistic visualisation, not an accurate vehicle model.">
+        <defs><linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a3d42"/><stop offset=".5" stop-color="#8b9096"/><stop offset="1" stop-color="#26282c"/></linearGradient></defs>
+        <g fill="none" stroke="#FF263F" stroke-width="2" opacity=".85">
+          <path class="aero-flow" d="M20 150 C 200 130, 420 118, 880 132"/>
+          <path class="aero-flow" d="M20 190 C 240 172, 520 160, 880 178"/>
+          <path class="aero-flow" d="M40 250 C 300 238, 600 232, 870 244"/>
+        </g>
+        <path d="M120 245 L150 205 Q170 178 250 170 L360 158 Q430 96 540 92 Q640 90 700 150 L770 165 Q830 172 845 205 L855 245 L770 245 A46 46 0 0 0 678 245 L330 245 A46 46 0 0 0 238 245 Z" fill="url(#bodyGrad)" stroke="#C4C8CD" stroke-width="2"/>
+        <circle cx="284" cy="245" r="34" fill="#101012" stroke="#C4C8CD" stroke-width="3"/><circle cx="284" cy="245" r="13" fill="#2c2d30" stroke="#74777C"/>
+        <circle cx="724" cy="245" r="34" fill="#101012" stroke="#C4C8CD" stroke-width="3"/><circle cx="724" cy="245" r="13" fill="#2c2d30" stroke="#74777C"/>
+        <path d="M395 152 Q460 108 545 106 Q625 106 672 152" fill="rgba(120,180,220,.18)" stroke="#9ad3e8"/>
+        <rect x="838" y="150" width="34" height="7" rx="3" fill="#C90020"/>
+      </svg>
+      <button class="aero-hotspot" type="button" data-aero="splitter" style="left:14%;top:80%" aria-label="Front splitter">1</button>
+      <button class="aero-hotspot" type="button" data-aero="hood" style="left:35%;top:52%" aria-label="Hood design">2</button>
+      <button class="aero-hotspot" type="button" data-aero="intakes" style="left:21%;top:68%" aria-label="Air intakes">3</button>
+      <button class="aero-hotspot" type="button" data-aero="profile" style="left:56%;top:36%" aria-label="Side profile">4</button>
+      <button class="aero-hotspot" type="button" data-aero="spoiler" style="left:94%;top:46%" aria-label="Rear spoiler">5</button>
+      <button class="aero-hotspot" type="button" data-aero="diffuser" style="left:89%;top:82%" aria-label="Rear diffuser">6</button>
+      <button class="aero-hotspot" type="button" data-aero="wheels" style="left:80%;top:80%" aria-label="Wheels">7</button>
+      <button class="aero-hotspot" type="button" data-aero="lights" style="left:16%;top:58%" aria-label="Headlight design">8</button>
+      </div>
+      <div class="aero-info glass" id="aeroInfo" aria-live="polite">
+        <h3 id="aeroTitle">Select a marker</h3><p id="aeroText">Each hotspot explains a verified design element of Supra generations in general terms. Generation-specific details are in the showcases above.</p>
+      </div>
+    </div>
+    <p class="caption" style="margin-top:.8rem">Profile artwork is an original organisational illustration, not a traced vehicle blueprint and not a scale model of any generation.</p>
+  </div>
+</section>
+
+<!-- 16 Interior gallery -->
+<section id="interiors">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow muted">Inside the cockpit</p>
+      <h2>Interior gallery</h2>
+      <p>Verified interior photography. Freely licensed interior images for MK1–MK3 were not found in Commons sources searched — those eras are represented photographically outside, and no modern interior is presented as an older car\'s.</p>
+    </div>
+    <div class="h-gallery" data-reveal aria-label="Interior photography, horizontally scrollable">
+      <figure><img src="assets/interiors/mk4-rz-1995.jpg" alt="Interior of a 1995 Toyota Supra RZ (MK4)" width="1600" height="1067" loading="lazy"><figcaption>MK4 · Supra RZ (1995) interior — CC BY-SA 4.0, Tokumeigakarinoaoshima</figcaption></figure>
+      <figure><img src="assets/interiors/mk5-rz.jpg" alt="Interior of a Toyota GR Supra RZ (MK5)" width="1600" height="1067" loading="lazy"><figcaption>MK5 · GR Supra RZ interior — CC BY-SA 4.0, Tokumeigakarinoaoshima</figcaption></figure>
+      <figure><img src="assets/images/mk5-detail2.jpg" alt="Close detail of GR Supra rear lettering" width="1600" height="1067" loading="lazy"><figcaption>MK5 detail · “Supra” rear lettering — CC BY-SA 4.0, Dietmar Rabich</figcaption></figure>
+      <figure><img src="assets/images/mk5-detail4.jpg" alt="Close detail of GR Supra hood emblem" width="1600" height="1067" loading="lazy"><figcaption>MK5 detail · hood emblem — CC BY-SA 4.0, Dietmar Rabich</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 17 Technical comparison -->
+<section id="compare">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow muted">Side by side · labelled by market &amp; year</p>
+      <h2>Compare generations</h2>
+      <p>Select generations to compare verified headline specifications. Power bars appear only where figures share the same printed unit (hp); PS and DIN hp figures are shown as printed and never merged. Unavailable data is shown as unavailable.</p>
+    </div>
+    <div class="compare-controls" data-reveal role="group" aria-label="Select generations to compare">
+      <label class="check-pill"><input type="checkbox" value="mk1" checked> MK1</label>
+      <label class="check-pill"><input type="checkbox" value="mk2"> MK2</label>
+      <label class="check-pill"><input type="checkbox" value="mk3"> MK3</label>
+      <label class="check-pill"><input type="checkbox" value="mk4" checked> MK4</label>
+      <label class="check-pill"><input type="checkbox" value="mk5" checked> MK5</label>
+      <span class="seg" role="group" aria-label="Power unit display">
+        <button type="button" id="unitPrinted" aria-pressed="true">As printed</button>
+        <button type="button" id="unitKw" aria-pressed="false">kW (converted, hp rows only)</button>
+      </span>
+    </div>
+    <div class="compare-scroll" data-reveal><table class="compare-table" id="compareTable" aria-label="Supra generation comparison table"></table></div>
+    <p class="caption" id="compareNote" style="margin-top:.8rem"></p>
+  </div>
+</section>
+
+<!-- 18 Historical timeline -->
+<section id="timeline">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">1978 → Today</p>
+      <h2>Historical timeline</h2>
+      <p>Milestones across all five generations. Select a year to jump to that generation\'s showcase. Production dates, launch dates and model years are labelled as such in the generation sections.</p>
+    </div>
+    <ol class="timeline" id="timelineList" data-reveal></ol>
+  </div>
+</section>
+
+<!-- 19 Motorsport heritage -->
+<section id="motorsport">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow" style="color:var(--racing-red)">Competition lineage</p>
+      <h2>Motorsport heritage</h2>
+      <p>From 1980s touring cars to today\'s GR Supra GT500 — the Supra\'s engineering has repeatedly been proven under racing conditions. Only sourced claims are made here.</p>
+    </div>
+    <div class="edition-grid">
+      <article class="edition-card" data-reveal><p class="count">1984–85 · A60</p><h3>British &amp; rally success</h3><p>Toyota UK Magazine records Win Percy\'s 1984 BSCC win, Barry Sheene\'s 1985 success and Per Eklund\'s 1985 Ulster Rally Group A title in Celica Supras.</p></article>
+      <article class="edition-card" data-reveal><p class="count">Late 1980s · A70</p><h3>IMSA GTO campaign</h3><p>All American Racers campaigned turbocharged Supras in IMSA GTO racing, establishing the model\'s North American motorsport credibility. The 1988 Turbo A was a Group A homologation special (270 bhp as printed by Toyota UK).</p></article>
+      <article class="edition-card" data-reveal><p class="count">2000s → Today · A80 / A90</p><h3>GT500 heritage</h3><p>Supra raced at the top level of Japan\'s GT series in A80-based form in the early 2000s, and the GR Supra GT500 has contested Super GT since 2014. Per-season championship detail should be verified in the sources file before quoting specific titles.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 20 Photography gallery -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow muted">The exhibition walls</p>
+      <h2>Photography gallery</h2>
+      <p>Genuine Toyota Supra photography under free licences, downloaded locally with attribution. Select any image to view it enlarged with its credit.</p>
+    </div>
+    <div class="photo-grid" id="photoGrid" data-reveal></div>
+  </div>
+</section>
+
+<!-- 21 Final hero / outro -->
+<section class="outro" id="outro">
+  <img class="bg" src="assets/images/mk4-rear.jpg" alt="" width="1920" height="1080" loading="lazy" aria-hidden="true">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>1978 — Today</p>
+    <h2 data-reveal>Five generations.<br>One extraordinary legacy.</h2>
+    <p data-reveal>From its earliest roots to the modern GR Supra, explore the evolution of an automotive icon — then step back into the studio and make it yours.</p>
+    <div class="hero-ctas" style="justify-content:center" data-reveal>
+      <a class="btn btn-primary" href="#showroom">Explore the Showroom</a>
+      <a class="btn btn-ghost" href="#timeline">Revisit the Timeline</a>
+      <a class="btn btn-ghost" href="#hero">Return to Top</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 22 Footer & credits -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="brand" style="font-size:2rem">SUPR<span>A</span></p>
+        <p style="margin-top:.8rem;max-width:20rem">A Legacy in Motion — an interactive museum of five Supra generations, 1978 to today.</p>
+        <p class="caption" style="margin-top:1rem">Engineering emotion since 1978.</p>
+      </div>
+      <nav aria-label="Generations footer">
+        <h3>Generations</h3><ul>
+          <li><a href="#mk1">MK1 · A40/A50</a></li><li><a href="#mk2">MK2 · A60</a></li><li><a href="#mk3">MK3 · A70</a></li>
+          <li><a href="#mk4">MK4 · A80</a></li><li><a href="#mk5">MK5 · A90/J29</a></li><li><a href="#special-editions">Special Editions</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Exhibition footer">
+        <h3>Exhibition</h3><ul>
+          <li><a href="#showroom">3D Showroom</a></li><li><a href="#compare">Compare</a></li><li><a href="#timeline">Timeline</a></li>
+          <li><a href="#gallery">Photography</a></li><li><a href="#motorsport">Motorsport</a></li>
+        </ul>
+        <h3 style="margin-top:1.6rem">Official Toyota resources</h3><ul>
+          <li><a href="https://www.toyota.com/discontinued-vehicles/grsupra" target="_blank" rel="noopener">Toyota GR Supra legacy ↗</a></li>
+          <li><a href="https://pressroom.toyota.com/the-supra-lineage/" target="_blank" rel="noopener">The Supra Lineage ↗</a></li>
+          <li><a href="https://global.toyota/en/mobility/toyota-brand/gallery/supra.html" target="_blank" rel="noopener">Toyota Global Supra gallery ↗</a></li>
+          <li><a href="https://mag.toyota.co.uk/history-of-the-toyota-supra/" target="_blank" rel="noopener">Toyota UK Magazine history ↗</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Photography &amp; 3D credits</h3>
+        <ul class="credits-list" id="creditsList"><li>Loading asset credits from the local manifest…</li></ul>
+        <p class="caption" style="margin-top:.6rem">3D: MK4 © Martin Trafas (CC BY 4.0); MK5 © Jiaxing, modified from thelightning (CC BY 4.0). HDRI: Poly Haven “Studio Small 08” © Sergej Majboroda (CC0). Fonts: SIL Open Font License 1.1 (Google Fonts). Full records: manifest shipped at <span class="spec-mono">assets/manifest.json</span>.</p>
+      </div>
+    </div>
+    <p class="disclaimer">An independent automotive enthusiast showcase. Not affiliated with or endorsed by Toyota Motor Corporation. Toyota and Supra are trademarks of their respective owners. Specifications are reproduced with market, model-year, engine and trim labels from the sources documented for this project; figures differ by market and are never merged. Paint names in the showroom are visualisation presets and are not claimed as factory options for every generation. Known limitations: interactive 3D models are included only for MK4 and MK5 under verified CC-BY licences; MK1, MK2 and MK3 are photographic showcases because no redistributable model under suitable terms was verified. No game-derived assets are used.</p>
+    <p class="caption" style="margin-top:1.2rem">SUPRA — A Legacy in Motion · Five generations. One extraordinary legacy. · Built as a static site — no backend, no tracking.</p>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photograph viewer">
+  <div class="lb-media"><img id="lbImg" src="" alt=""></div>
+  <div class="lb-bar">
+    <p id="lbCaption"></p>
+    <div style="display:flex;gap:.5rem">
+      <button class="icon-btn" type="button" id="lbPrev" aria-label="Previous photograph">PREV</button>
+      <button class="icon-btn" type="button" id="lbNext" aria-label="Next photograph">NEXT</button>
+      <button class="icon-btn" type="button" id="lbClose" aria-label="Close viewer">CLOSE</button>
+    </div>
+  </div>
+</dialog>
+
+<noscript><style>.preloader{display:none}[data-reveal]{opacity:1;transform:none}</style>
+<div style="padding:6rem 1.5rem;text-align:center"><h2 style="font-size:2rem">SUPRA — A Legacy in Motion</h2><p style="margin-top:1rem">This exhibition\'s interactive 3D, comparison tool and galleries need JavaScript. The generation histories and specifications in the page above remain readable without it.</p></div></noscript>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

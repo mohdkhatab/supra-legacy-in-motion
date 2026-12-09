@@ -1,0 +1,30 @@
+/* tokens.css — semantic design tokens (§10 of brief) */
+:root{
+  --background:#080808;
+  --background-secondary:#101010;
+  --surface:#18191B;
+  --carbon:#202124;
+  --primary:#C90020;
+  --primary-hover:#F02B40;
+  --racing-red:#FF263F;
+  --metallic:#C4C8CD;
+  --foreground:#F5F5F5;
+  --foreground-secondary:#B4B6BA;
+  --muted:#74777C;
+  --divider:#2C2D30;
+  --glass:rgba(20,20,20,.55);
+  --glass-highlight:rgba(255,255,255,.08);
+  --mk1:#C9A227;
+  --mk2:#6FD3E7;
+  --mk3:#E0442E;
+  --mk4:#D8A03C;
+  --mk5:#FF263F;
+  --font-display:"Barlow Condensed","Arial Narrow",sans-serif;
+  --font-ui:"Space Grotesk",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+  --nav-h:4.25rem;
+  --radius:1rem;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --shadow-glass:0 18px 50px rgba(0,0,0,.55),inset 0 1px 0 var(--glass-highlight);
+}

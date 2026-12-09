@@ -1,0 +1,275 @@
+{
+  "project": "SUPRA — A LEGACY IN MOTION",
+  "agent": "AGENT 02 — AUTOMOTIVE RESEARCH",
+  "research_date": "2026-12-09",
+  "rules": {
+    "never_combine_across": ["market", "engine", "model_year", "trim_or_grade", "rating_standard"],
+    "units": "Reproduced as printed by source (hp, PS, DIN hp, bhp, lb-ft, Nm, kg-m). No conversions applied by this research.",
+    "unverified": "UNAVAILABLE"
+  },
+  "sources": [
+    {"id": "S1", "title": "Toyota USA Pressroom — The Supra Lineage", "url": "https://pressroom.toyota.com/the-supra-lineage/", "type": "official"},
+    {"id": "S2", "title": "Toyota USA Pressroom — Toyota Supra: An Icon A Half-Century in the Making (2019-05-12)", "url": "https://pressroom.toyota.com/toyota-supra-icon-half-century-in-making/", "type": "official"},
+    {"id": "S3", "title": "Toyota.com — Legacy of GR Supra (discontinued vehicles)", "url": "https://www.toyota.com/discontinued-vehicles/grsupra", "type": "official"},
+    {"id": "S4", "title": "Toyota UK Magazine — History of the Toyota Supra", "url": "https://mag.toyota.co.uk/history-of-the-toyota-supra/", "type": "official"},
+    {"id": "S5", "title": "Toyota Global — Supra gallery", "url": "https://global.toyota/en/mobility/toyota-brand/gallery/supra.html", "type": "official"},
+    {"id": "S6", "title": "Toyota Global — TOYOTA INTRODUCES A NEW MODEL-THE SUPRA (1986-02-06)", "url": "https://global.toyota/en/detail/7776580", "type": "official"},
+    {"id": "S7", "title": "Toyota Global/TGR — Partially upgraded Supra and A90 Final Edition (2024-11-28)", "url": "https://global.toyota/en/newsroom/toyota/41894560.html", "type": "official"},
+    {"id": "S8", "title": "Toyota Global/TGR — Japan launch partially upgraded RZ and A90 Final Edition (2025-03-21)", "url": "https://global.toyota/en/newsroom/toyota/42475735.html", "type": "official"},
+    {"id": "S9", "title": "Toyota Europe Newsroom — A90 Final Edition and Lightweight EVO (2024-11-28)", "url": "https://newsroom.toyota.eu/new-high-performance-a90-final-edition-and-upgraded-gr-supra-lightweight-evo-announced", "type": "official"},
+    {"id": "S10", "title": "Toyota USA Pressroom — A Legend Returns: 2020 GR Supra debut (2019-01-14)", "url": "https://pressroom.toyota.com/legend-returns-2020-toyota-supra-makes-world-debut/", "type": "official"},
+    {"id": "S11", "title": "Toyota USA Pressroom — GR Supra races into 2021 (2020-02-13)", "url": "https://pressroom.toyota.com/toyota-gr-supra-races-into-2021-with-more-power-and-first-ever-four-cylinder-turbo-model", "type": "official"},
+    {"id": "S12", "title": "Toyota USA Pressroom — GR Supra adds MT for 2023 / A91-MT (2022-04-28)", "url": "https://pressroom.toyota.com/toyota-gr-supra-adds-manual-transmission-and-enhanced-drive-dynamics-for-2023", "type": "official"},
+    {"id": "S13", "title": "Toyota USA Pressroom — 2024 GR Supra 45th Anniversary (2023-06-21)", "url": "https://pressroom.toyota.com/2024-gr-supra-celebrates-45-years-of-legendary-power", "type": "official"},
+    {"id": "S14", "title": "Toyota USA Pressroom — Take One Last Lap: GR Supra MkV Final Edition (2025-04-03)", "url": "https://pressroom.toyota.com/take-one-last-lap-in-the-toyota-gr-supra-mkv-final-edition/", "type": "official"},
+    {"id": "S15", "title": "Toyota JP 75 Years lineage — Supra 1st gen Japan naming (A70, 1986)", "url": "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60006816/index.html", "type": "official"},
+    {"id": "S16", "title": "Toyota JP 75 Years lineage — Supra 2nd gen Japan naming (A80, 1993)", "url": "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60006850/index.html", "type": "official"},
+    {"id": "S17", "title": "Toyota UK GR Supra press kit / technical specifications (May 2022)", "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/220509M-GR-Supra-Press-Kit.pdf", "type": "official"},
+    {"id": "W1", "title": "Wikipedia — Toyota Supra", "url": "https://en.wikipedia.org/wiki/Toyota_Supra", "type": "secondary"},
+    {"id": "W2", "title": "JDMBUYSELL — Toyota Supra A60 buyers guide", "url": "https://www.jdmbuysell.com/learn/toyota/supra/a60", "type": "secondary"},
+    {"id": "W3", "title": "JDMBUYSELL — Toyota Supra A70 buyers guide", "url": "https://www.jdmbuysell.com/learn/toyota/supra/a70", "type": "secondary"},
+    {"id": "W4", "title": "JDMBUYSELL — Toyota Supra A80 buyers guide", "url": "https://www.jdmbuysell.com/learn/toyota/supra/a80", "type": "secondary"},
+    {"id": "W5", "title": "CarBuzz — Beginning of Mk1 and Mk2 Supra (US/Canada table)", "url": "https://carbuzz.com/45-years-of-toyota-supra-part-1-the-celica-years", "type": "secondary"},
+    {"id": "W6", "title": "Toyota Europe — 2020 GR Supra 2.0L announcement/spec", "url": "https://newsroom.toyota.eu/2020-toyota-gr-supra-20-dpl", "type": "official"}
+  ],
+  "generations": [
+    {
+      "id": "MK1",
+      "name": "1st generation — Celica Supra / Celica XX",
+      "chassis_codes": ["A40", "A50"],
+      "chassis_subcodes_secondary": [
+        {"code": "MA45", "engine": "M-EU 2.0", "market": "Japan"},
+        {"code": "MA46", "engine": "4M-E 2.6", "market": "Japan / North America"},
+        {"code": "MA47", "engine": "5M-E 2.8", "market": "world/export"},
+        {"code": "MA55/MA56", "engine": "later Japan variants", "market": "Japan"}
+      ],
+      "production_years": {"value": "Apr 1978 – Jun 1981", "source_id": "W1", "note": "Toyota.com gen range 1978-1981 (S3). Toyota USA lineage heading 1979-1981 is US framing (S1)."},
+      "model_years_north_america": {"value": "1979-1981", "source_id": "W1"},
+      "drivetrain": "Front-engine, rear-wheel drive",
+      "transmissions": [
+        {"type": "5-speed W50 manual", "source_id": "W1", "basis": "secondary"},
+        {"type": "4-speed A40D automatic (early) / A43D automatic (1981 2.8)", "source_id": "W1", "basis": "secondary"},
+        {"type": "manual or automatic offered (official general statement)", "source_id": "S1"}
+      ],
+      "specifications": [
+        {"market": "USA", "period": "1979 launch", "trim": "base Celica Supra (US)", "engine_code": "4M-E (code not named in S2 prose)", "engine": "2.6L SOHC I6", "power": {"value": 110, "unit": "hp", "source_id": "S2", "source_url": "https://pressroom.toyota.com/toyota-supra-icon-half-century-in-making/"}, "torque": {"value": "UNAVAILABLE", "note": "not in official Toyota fetched; do not borrow Japan figure"}},
+        {"market": "Japan", "period": "Apr 1978–Aug 1980", "trim": "MA45", "engine_code": "M-EU", "engine": "2.0L 12v SOHC I6", "power": {"value": "125 PS (92 kW; 123 hp)", "source_id": "W1", "basis": "secondary"}, "torque": {"value": "136 lb-ft (184 Nm)", "source_id": "W1", "basis": "secondary"}},
+        {"market": "Japan", "period": "Apr 1978–Aug 1980", "trim": "MA46", "engine_code": "4M-E", "engine": "2.6L 12v SOHC I6", "power": {"value": "140 PS (103 kW; 138 hp)", "source_id": "W1", "basis": "secondary"}, "torque": {"value": "136 lb-ft (184 Nm) [grouped row, caution]", "source_id": "W1", "basis": "secondary"}},
+        {"market": "North America", "period": "Jan 1979–Aug 1980", "trim": "MA46", "engine_code": "4M-E", "engine": "2.6L I6", "power": {"value": "110 hp (82 kW; 112 PS)", "source_id": "W1", "basis": "secondary; 110 hp corroborated by S2"}, "torque": {"value": "UNAVAILABLE", "note": "official"}},
+        {"market": "World/US", "period": "Aug 1980–Jul 1981 (1981 MY)", "trim": "MA47", "engine_code": "5M-E", "engine": "2.8L 12v SOHC I6", "power": {"value": "116 hp (87 kW; 118 PS)", "source_id": "S2 for hp; W1 for torque"}, "torque": {"value": "145 lb-ft (197 Nm)", "source_id": "W1", "basis": "secondary"}}
+      ],
+      "dimensions_secondary": {"wheelbase_mm": 2630, "length_mm": "4600-4615", "width_mm": 1650, "height_mm": "1290-1310", "kerb_kg": "1150-1270", "note": "Range across variants, W1 infobox. Official Toyota dimension UNAVAILABLE.", "source_id": "W1"},
+      "highlights": [
+        "Celica liftback stretched longer/wider, front elongated for inline-six (S1, S4)",
+        "2.6L engine: first Toyota production EFI engine per Toyota USA lineage (S1)",
+        "Japan name Celica XX / Double X (S2); US for 1979 (S2)",
+        "Four-wheel independent suspension and four-wheel disc brakes standard (S1)",
+        "1981 US Sports Performance Package option (S2)"
+      ],
+      "special_editions": [],
+      "photos": [
+        {"view": "exterior (orientation unverified)", "file_title": "File:1979 Toyota Celica XX 2000G.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:1979_Toyota_Celica_XX_2000G.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/1979_Toyota_Celica_XX_2000G.jpg", "license": "CC0", "author": "TTTNIS"},
+        {"view": "rear", "file_title": "File:Toyota Celica XX 2.0G rear.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:Toyota_Celica_XX_2.0G_rear.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Toyota_Celica_XX_2.0G_rear.jpg", "license": "CC0", "author": "TTTNIS"},
+        {"view": "rear", "file_title": "File:1979 Toyota Celica XX 2000G rear.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:1979_Toyota_Celica_XX_2000G_rear.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/1979_Toyota_Celica_XX_2000G_rear.jpg", "license": "CC0", "author": "TTTNIS"},
+        {"view": "exterior", "file_title": "File:1979 Toyota Celica Supra Mk I Coupe (23155184553).jpg", "file_page": "https://commons.wikimedia.org/wiki/File:1979_Toyota_Celica_Supra_Mk_I_Coupe_(23155184553).jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/1979_Toyota_Celica_Supra_Mk_I_Coupe_%2823155184553%29.jpg", "license": "CC BY 2.0", "author": "Sicnag"},
+        {"view": "interior", "status": "UNAVAILABLE"},
+        {"view": "engine", "status": "UNAVAILABLE"}
+      ]
+    },
+    {
+      "id": "MK2",
+      "name": "2nd generation — Celica Supra / Celica XX (A60)",
+      "chassis_codes": ["A60"],
+      "chassis_subcodes_secondary": [
+        {"code": "MA61", "engine": "5M-GE/GEU 2.8", "market": "Japan/export"},
+        {"code": "MA63", "engine": "M-TEU 2.0 turbo", "market": "Japan"},
+        {"code": "MA67", "engine": "5M-GE 2.8 wide", "market": "North America"},
+        {"code": "GA61", "engine": "1G-EU/GEU 2.0", "market": "Japan"}
+      ],
+      "production_years": {"value": "Jul 1981 – Dec 1985", "source_id": "W1/S4", "note": "S4: Japan Jul 1981, Europe Aug 1982, ended Dec 1985"},
+      "model_years": {"value": "1982-1986", "source_id": "W1/S3"},
+      "drivetrain": "Front-engine, rear-wheel drive; independent rear suspension debut (S2)",
+      "transmissions": [
+        {"type": "5-speed manual (W58 US standard 1982; W55/W57 variants)", "source_id": "W1", "basis": "secondary"},
+        {"type": "4-speed A43DL / A43DE automatic", "source_id": "W1", "basis": "secondary"},
+        {"type": "five-speed manual or four-speed automatic (US, official)", "source_id": "S2"}
+      ],
+      "specifications": [
+        {"market": "USA", "period": "1982 MY launch", "trim": "L-type and P-type (mechanically identical)", "engine_code": "5M-GE", "engine": "2.8L DOHC I6", "power": {"value": 145, "unit": "hp", "source_id": "S2"}, "torque": {"value": "155 lb-ft (210 Nm) @4400", "source_id": "W1", "basis": "secondary"}},
+        {"market": "USA", "period": "by 1985", "trim": "L/P (unspecified in S2 sentence)", "engine_code": "5M-GE", "engine": "2.8L DOHC I6", "power": {"value": 161, "unit": "hp", "note": "S2: '161 hp by 1985'", "source_id": "S2"}, "torque": {"value": "UNAVAILABLE"}},
+        {"market": "Japan", "period": "Jul 1981 launch, 2800GT (E-MA61)", "trim": "2800GT", "engine_code": "5M-GEU", "engine": "2.8L I6", "power": {"value": "170 PS (as printed)", "source_id": "W2", "basis": "secondary citing Toyota period releases"}, "torque": {"value": "24.0 kg-m", "source_id": "W2", "basis": "secondary"}},
+        {"market": "Japan", "period": "Jul 1981 launch, 2000 L/S (E-GA61)", "trim": "2000 L / 2000 S", "engine_code": "1G-EU", "engine": "2.0L I6", "power": {"value": "125 PS @5400 (as printed)", "source_id": "W2", "basis": "secondary"}, "torque": {"value": "17.5 kg-m @4400", "source_id": "W2", "basis": "secondary"}},
+        {"market": "Japan", "period": "from 1982-08-17, 2000GT Twin Cam 24", "trim": "2000GT Twin Cam 24", "engine_code": "1G-GEU", "engine": "2.0L DOHC 24v I6", "power": {"value": "160 hp as printed (source prints hp; do not relabel as PS)", "source_id": "W2", "basis": "secondary"}, "torque": {"value": "18.5 kg-m @5200", "source_id": "W2", "basis": "secondary"}},
+        {"market": "Europe/UK", "period": "1982-1985", "trim": "MA61 (unspecified trim)", "engine_code": "5M-GE", "engine": "2.8L DOHC I6", "power": {"value": "UNAVAILABLE as single official figure", "note": "S4 names engine only. W1 lists 170 PS secondary; other secondary tables differ up to 181. Do not apply US 145 hp to UK cars.", "source_id": "S4/W1"}, "torque": {"value": "UNAVAILABLE"}}
+      ],
+      "dimensions_secondary": {"wheelbase_mm": 2614, "length_mm": 4661, "width_mm": "1695 (1720 with flares)", "height_mm": 1321, "note": "W1 infobox. Official UNAVAILABLE. Cd 0.348 reported secondary.", "source_id": "W1"},
+      "highlights": [
+        "Pop-up headlights, exclusive front vs Celica (S2, S3, S4)",
+        "US L-type (Luxury) / P-type (Performance); P adds flares, wider wheels/tyres, sport interior (S1)",
+        "Lotus chassis tuning; Car and Driver 10 Best 1983-1984 (S2)",
+        "UK supply ~100 cars/month, Europe from Aug 1982 (S4)",
+        "~115,000 sold in US (S2, sales figure)"
+      ],
+      "special_editions": [
+        {"name": "Super 2000GT (Japan, reported)", "status": "UNAVAILABLE from official Toyota; secondary report of 800 cars via ENGINE magazine", "source_id": "W2"}
+      ],
+      "photos": [
+        {"view": "exterior", "file_title": "File:1984 Toyota Celica Supra 2.8 Auto.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:1984_Toyota_Celica_Supra_2.8_Auto.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/1984_Toyota_Celica_Supra_2.8_Auto.jpg", "license": "CC BY 2.0", "author": "Kieran White"},
+        {"view": "exterior", "file_title": "File:1983 Toyota Supra A60 MkII 2800GT (30529730192).jpg", "file_page": "https://commons.wikimedia.org/wiki/File:1983_Toyota_Supra_A60_MkII_2800GT_(30529730192).jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/1983_Toyota_Supra_A60_MkII_2800GT_%2830529730192%29.jpg", "license": "CC BY 2.0", "author": "Sicnag"},
+        {"view": "exterior", "file_title": "File:Toyota Celica Supra (1984) (53778667852).jpg", "file_page": "https://commons.wikimedia.org/wiki/File:Toyota_Celica_Supra_(1984)_(53778667852).jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Toyota_Celica_Supra_%281984%29_%2853778667852%29.jpg", "license": "CC BY 2.0", "author": "Charles from Port Chester, New York"},
+        {"view": "rear-specific", "status": "UNAVAILABLE"},
+        {"view": "interior", "status": "UNAVAILABLE"},
+        {"view": "engine", "status": "UNAVAILABLE"}
+      ]
+    },
+    {
+      "id": "MK3",
+      "name": "3rd generation — Supra A70 (first standalone Supra)",
+      "chassis_codes": ["A70", "MA70 (3.0)", "GA70 (2.0 Japan)", "JZA70 (2.5 Japan from 1990)"],
+      "production_years": {"value": "Feb 1986 – Apr 1993", "source_id": "W1", "note": "Japan launch 1986-02-06 (S6/S15). S4 prose says produced until 1992 — conflict flagged. S1 heading 1988-1993 conflicts with its own text (own identity 1986, turbo 1987)."},
+      "model_years": {"value": "1986-1993 (US from mid-1986 as 1986.5)", "source_id": "W1/S2"},
+      "drivetrain": "Front-engine, rear-wheel drive; double-wishbone all corners (S6)",
+      "transmissions": [
+        {"type": "5-speed W58 manual (NA)", "source_id": "W1", "basis": "secondary"},
+        {"type": "5-speed R154 manual (Turbo)", "source_id": "W1", "basis": "secondary"},
+        {"type": "4-speed A340E automatic optional (both)", "source_id": "W1", "basis": "secondary"}
+      ],
+      "specifications": [
+        {"market": "Japan", "period": "1986-02-06 launch", "trim": "3.0GT Turbo (E-MA70)", "engine_code": "7M-GTEU", "engine": "2954cc twin-cam turbo I6, air-cooled intercooler", "power": {"value": "230 PS net @5600", "source_id": "S6"}, "torque": {"value": "33.0 kg-m net @4000", "source_id": "S6"}},
+        {"market": "Japan", "period": "1986 launch", "trim": "2.0GT Twin Turbo (E-GA70)", "engine_code": "1G-GTEU", "engine": "1988cc twin-turbo I6", "power": {"value": "185 PS @6200", "source_id": "S15"}, "torque": {"value": "UNAVAILABLE"}},
+        {"market": "Japan", "period": "1986 launch", "trim": "2.0GT (E-GA70)", "engine_code": "1G-GEU", "engine": "1988cc DOHC I6", "power": {"value": "140 PS @6400", "source_id": "S15"}, "torque": {"value": "UNAVAILABLE"}},
+        {"market": "Japan", "period": "1988 Turbo A homologation", "trim": "3.0GT Turbo A", "engine_code": "7M-GTE (uprated)", "engine": "3.0L turbo I6", "power": {"value": "270 bhp (as printed by Toyota UK, no rpm)", "source_id": "S4"}, "torque": {"value": "UNAVAILABLE"}, "units_note": "500 built reported by secondary sources only (toyota-supra.info) — verify before publishing count"},
+        {"market": "Japan", "period": "from Aug 1990", "trim": "2.5GT Twin Turbo (JZA70)", "engine_code": "1JZ-GTE", "engine": "2.5L twin-turbo I6", "power": {"value": "280 PS", "source_id": "W3", "basis": "secondary citing Toyota catalogue"}, "torque": {"value": "UNAVAILABLE (official in fetched sources)"}},
+        {"market": "USA", "period": "1986.5 launch", "trim": "Supra (NA)", "engine_code": "7M-GE", "engine": "3.0L DOHC I6", "power": {"value": 200, "unit": "hp", "source_id": "S2"}, "torque": {"value": "196 lb-ft", "source_id": "S2"}},
+        {"market": "USA", "period": "1987+", "trim": "Supra Turbo", "engine_code": "7M-GTE", "engine": "3.0L turbo/intercooled I6", "power": {"value": 230, "unit": "hp", "source_id": "S2"}, "torque": {"value": "246 lb-ft", "source_id": "S2"}},
+        {"market": "USA", "period": "from 1989", "trim": "Supra Turbo (secondary split)", "engine_code": "7M-GTE", "engine": "3.0L turbo I6", "power": {"value": "232 hp @5600", "source_id": "W1", "basis": "secondary"}, "torque": {"value": "254 lb-ft @3200", "source_id": "W1", "basis": "secondary"}},
+        {"market": "UK", "period": "1989-08 Turbo (after facelift)", "trim": "Supra Turbo (UK)", "engine_code": "7M-GTE (same as Japan 3.0GT Turbo per S4)", "engine": "3.0L turbo I6", "power": {"value": "UNAVAILABLE absolute in S4 (+15% vs NA stated)", "source_id": "S4"}, "torque": {"value": "254 lb-ft", "source_id": "S4"}, "extra": "S4: top speed 153 mph, 0-60 mph 6.1s"}
+      ],
+      "dimensions_japan_representative": {"length_mm": 4620, "width_mm": 1690, "height_mm": 1310, "wheelbase_mm": 2595, "weights_kg": {"3.0GT Turbo": 1520, "GT Twin Turbo": 1440, "GT": 1370}, "note": "Toyota JP representative grades (S15). Export/US width differs — UNAVAILABLE official, do not apply Japan width to US cars.", "cd": 0.32, "cd_source_id": "S6"},
+      "highlights": [
+        "First standalone Supra, Celica name dropped; Celica FWD, Supra RWD (S2, S4, S15)",
+        "First Supra with ABS; first US Toyota with turbo + ABS in 1987 (S2, S1)",
+        "TEMS; Sport Package LSD+TEMS (S2)",
+        "Sport Roof targa (S2); Japan aero top from Jun 1986 (S15)",
+        "~109,000 sold in US (S2, sales figure)"
+      ],
+      "special_editions": [
+        {"name": "3.0GT Turbo A", "market": "Japan", "period": "1988", "note": "Group A homologation. Power row above. Count 500 secondary only."},
+        {"name": "3.0 Turbo Limited (wide body)", "market": "Japan", "period": "from Jan 1987", "source_id": "S15"}
+      ],
+      "photos": [
+        {"view": "exterior", "file_title": "File:1988 Toyota A70 Supra MkIII 3.0 Turbo (30646890485).jpg", "file_page": "https://commons.wikimedia.org/wiki/File:1988_Toyota_A70_Supra_MkIII_3.0_Turbo_(30646890485).jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/1988_Toyota_A70_Supra_MkIII_3.0_Turbo_%2830646890485%29.jpg", "license": "CC BY 2.0", "author": "Sicnag"},
+        {"view": "front right", "file_title": "File:1986.5 Toyota Supra, front right, 09-03-2023.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:1986.5_Toyota_Supra,_front_right,_09-03-2023.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/1986.5_Toyota_Supra%2C_front_right%2C_09-03-2023.jpg", "license": "CC BY-SA 4.0", "author": "MercurySable99"},
+        {"view": "rear left", "file_title": "File:1986.5 Toyota Supra, rear left, 09-03-2023.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:1986.5_Toyota_Supra,_rear_left,_09-03-2023.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/1986.5_Toyota_Supra%2C_rear_left%2C_09-03-2023.jpg", "license": "CC BY-SA 4.0", "author": "MercurySable99"},
+        {"view": "rear", "file_title": "File:1986-1992 Toyota Supra rear.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:1986-1992_Toyota_Supra_rear.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/1986-1992_Toyota_Supra_rear.jpg", "license": "CC0", "author": "Carluver23"},
+        {"view": "engine (mounted 7M turbo, verify context)", "file_title": "File:7mgte mounted.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:7mgte_mounted.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/7mgte_mounted.jpg", "license": "CC BY-SA 3.0", "author": "Neodarkshadow"},
+        {"view": "interior", "status": "UNAVAILABLE"}
+      ]
+    },
+    {
+      "id": "MK4",
+      "name": "4th generation — Supra A80 (JZA80)",
+      "chassis_codes": ["A80", "JZA80 (Japan, all grades)"],
+      "production_years": {"value": "May 1993 – Aug 2002", "source_id": "W1", "note": "Japan launch 1993-05-24 (S16)"},
+      "model_years_north_america": {"value": "1994-1998", "source_id": "W1", "note": "S2 prose frames US as 1993-1998 calendar; S3 gen range 1993-2002. UK discontinued late 1996 (S4)."},
+      "drivetrain": "Front-engine, rear-wheel drive (S4 general)",
+      "transmissions": [
+        {"type": "5-speed W58 manual (NA) / 4-speed A340E automatic", "source_id": "W1/S2", "basis": "secondary codes; official availability S2"},
+        {"type": "6-speed V160 Getrag manual (Turbo) / 4-speed A340E automatic", "source_id": "W1/S2"},
+        {"type": "US 6-speed manual hiatus for 1996 model year", "source_id": "S2"}
+      ],
+      "specifications": [
+        {"market": "Japan", "period": "May 1993 launch", "trim": "SZ (E-JZA80)", "engine_code": "2JZ-GE", "engine": "2997cc DOHC NA I6", "power": {"value": "225 PS @6000 (net)", "source_id": "S16"}, "torque": {"value": "UNAVAILABLE in S16 table"}},
+        {"market": "Japan", "period": "May 1993 launch", "trim": "RZ and GZ (E-JZA80)", "engine_code": "2JZ-GTE", "engine": "2997cc sequential twin-turbo I6", "power": {"value": "280 PS @5600 (net)", "source_id": "S16"}, "torque": {"value": "431 Nm (318 lb-ft) @3600", "source_id": "W1", "basis": "secondary"}},
+        {"market": "USA", "period": "1994-1998 MY", "trim": "Supra (NA)", "engine_code": "2JZ-GE", "engine": "3.0L NA I6", "power": {"value": 220, "unit": "hp", "source_id": "S2"}, "torque": {"value": "210 lb-ft @4800", "source_id": "W1", "basis": "secondary"}},
+        {"market": "USA", "period": "1994-1998 MY", "trim": "Supra Turbo", "engine_code": "2JZ-GTE", "engine": "3.0L sequential twin-turbo I6, iron block", "power": {"value": 320, "unit": "hp", "source_id": "S2"}, "torque": {"value": "315 lb-ft", "source_id": "S2"}},
+        {"market": "Europe (export turbo)", "period": "1993-1997", "trim": "Supra Turbo (Europe)", "engine_code": "2JZ-GTE export-spec", "engine": "3.0L sequential twin-turbo I6", "power": {"value": "326 hp (330 PS / 243 kW)", "source_id": "W1", "basis": "secondary"}, "torque": {"value": "325 lb-ft (441 Nm)", "source_id": "W1", "basis": "secondary"}},
+        {"market": "Europe/UK availability", "period": "1993+", "trim": "Turbo only in Europe per S4", "power": {"value": "UNAVAILABLE separate NA Europe figure (not offered per S4)", "source_id": "S4"}}
+      ],
+      "conflicts": [
+        "US official retrospective 320 hp (S2) vs secondary export 321 hp / Europe 326 hp (W1). Label by market.",
+        "Japan 280 PS reflects voluntary ceiling noted in S4; do not present 326 bhp range (S4) as Japan figure."
+      ],
+      "dimensions_japan_launch": {"length_mm": 4520, "width_mm": 1810, "height_mm": 1275, "wheelbase_mm": 2550, "weights_kg": {"GZ": 1540, "RZ": 1490, "SZ": 1410}, "source_id": "S16"},
+      "weight_us_turbo": {"value": "~3450 lb", "note": "US Turbo, Toyota retrospective (S2). Do not merge with Japan kg rows.", "source_id": "S2"},
+      "highlights": [
+        "2000GT-echoing proportions, long low bonnet, optional high rear spoiler (S4)",
+        "Lightweighting incl. hollow carpet fibres, aluminium hood/roof/bumper supports (S4, S2)",
+        "Toyota first six-speed gearbox on top-spec turbo (S4)",
+        "Just over 11,200 sold in US, nearly 7,000 Turbos (S2, sales)",
+        "All-generation production Apr 1978-Jul 2002 stated as 593,337 units (S4) — not Mk4-only"
+      ],
+      "special_editions": [],
+      "photos": [
+        {"view": "front left", "file_title": "File:1994 Toyota Supra Sport Roof in Red, front left.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:1994_Toyota_Supra_Sport_Roof_in_Red,_front_left.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/1994_Toyota_Supra_Sport_Roof_in_Red%2C_front_left.jpg", "license": "CC BY-SA 3.0", "author": "Mr.choppers"},
+        {"view": "rear left", "file_title": "File:1994 Toyota Supra Sport Roof in Red, rear left.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:1994_Toyota_Supra_Sport_Roof_in_Red,_rear_left.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/1994_Toyota_Supra_Sport_Roof_in_Red%2C_rear_left.jpg", "license": "CC BY-SA 3.0", "author": "Mr.choppers"},
+        {"view": "rear", "file_title": "File:1996-2002 Toyota Supra rear.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:1996-2002_Toyota_Supra_rear.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/1996-2002_Toyota_Supra_rear.jpg", "license": "CC0", "author": "TTTNIS"},
+        {"view": "exterior", "file_title": "File:Toyota Supra - 48289867046.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:Toyota_Supra_-_48289867046.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Toyota_Supra_-_48289867046.jpg", "license": "CC0", "author": "crash71100"},
+        {"view": "interior", "file_title": "File:The interior of Toyota Supra RZ mid-year 1995.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:The_interior_of_Toyota_Supra_RZ_mid-year_1995.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/The_interior_of_Toyota_Supra_RZ_mid-year_1995.jpg", "license": "CC BY-SA 4.0", "author": "Tokumeigakarinoaoshima"},
+        {"view": "engine bay", "file_title": "File:The engineroom of Toyota Supra RZ mid-year 1995.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:The_engineroom_of_Toyota_Supra_RZ_mid-year_1995.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/The_engineroom_of_Toyota_Supra_RZ_mid-year_1995.jpg", "license": "CC BY-SA 4.0", "author": "Tokumeigakarinoaoshima"},
+        {"view": "engine (tuned, flag)", "file_title": "File:Tuned 2JZ-GTE engine.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:Tuned_2JZ-GTE_engine.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Tuned_2JZ-GTE_engine.jpg", "license": "CC BY 2.0", "author": "chen chin"}
+      ]
+    },
+    {
+      "id": "MK5",
+      "name": "5th generation — GR Supra (A90 / J29)",
+      "chassis_codes": ["A90", "J29 (per S3: GR Supra A90/J29)"],
+      "production_years": {"value": "2019-2026 (gen range S3); US production ends Spring 2026 (S14)", "note": "Exact production-start month UNAVAILABLE in official fetched sources. First US model year 2020."},
+      "model_years_us": {"value": "2020-2026 (2026 = MkV Final Edition MY per S14)", "source_id": "S10/S14"},
+      "drivetrain": "Front-engine, rear-wheel drive, 2-seat coupe (S10, S14)",
+      "transmissions": [
+        {"type": "8-speed automatic with paddles (2020 launch, all grades then offered)", "source_id": "S10"},
+        {"type": "6-speed intelligent Manual Transmission iMT (from 2023 US MY, 3.0 grades; Europe introduced 2022 per S9)", "source_id": "S12/S9"}
+      ],
+      "specifications": [
+        {"market": "USA", "period": "2020 MY", "trim": "3.0 / 3.0 Premium / Launch Edition", "engine_code": "3.0L turbo I6 (B58 not named in 2020 US release)", "engine": "3.0L twin-scroll turbocharged I6", "power": {"value": 335, "unit": "hp", "source_id": "S10"}, "torque": {"value": "365 lb-ft (@1600-4500 per S11 retrospective)", "source_id": "S10/S11"}, "transmission": "8-speed automatic only"},
+        {"market": "USA", "period": "2021 MY+", "trim": "3.0 / 3.0 Premium / A91 Editions / 45th / MkV Final (2026 grades)", "engine_code": "3.0L turbo I6 (B58 named in S13)", "engine": "3.0L turbo I6, dual-branch manifold", "power": {"value": "382 hp @5800-6500", "source_id": "S11"}, "torque": {"value": "368 lb-ft @1800-5000", "source_id": "S11", "note": "One S12-story retrospective prints 367 lb-ft — conflict flagged; spec releases say 368."}, "transmission": "8AT; 6MT iMT option from 2023 MY on 3.0 grades"},
+        {"market": "USA", "period": "2021 MY+", "trim": "2.0 grade", "engine_code": "2.0L turbo I4 (code not named in S11)", "engine": "2.0L twin-scroll turbo I4, DI", "power": {"value": "255 hp @5000-6500", "source_id": "S11"}, "torque": {"value": "295 lb-ft @1550-4400", "source_id": "S11"}, "transmission": "8-speed automatic", "extra": "US weight 3181 lb (S11). 2025/2026 US continuation UNAVAILABLE in fetched official sources."},
+        {"market": "Europe", "period": "pre-Final 3.0 (base cited in Final release)", "trim": "GR Supra 3.0 (EU)", "engine_code": "3.0L turbo I6", "engine": "3.0L turbo I6", "power": {"value": "340 DIN hp (250 kW)", "source_id": "S9"}, "torque": {"value": "500 Nm", "source_id": "S9"}},
+        {"market": "Europe", "period": "from Mar 2020", "trim": "GR Supra 2.0 (EU)", "engine_code": "2.0L turbo I4", "engine": "2.0L turbo I4", "power": {"value": "258 DIN hp (190 kW) @5000-6500", "source_id": "W6"}, "torque": {"value": "400 Nm @1550-4400", "source_id": "W6"}},
+        {"market": "Japan", "period": "partially upgraded 3.0, prototype spec Nov 2024 / on sale spring 2025", "trim": "Supra 3.0 partially upgraded (RZ grade name in S8)", "engine_code": "B58B30O1", "engine": "2.997L I6", "power": {"value": "285 kW (387 PS) @5800", "source_id": "S7"}, "torque": {"value": "500 Nm @1800-5000", "source_id": "S7"}, "transmission": "6MT / 8AT (S7 spec table)"}
+      ],
+      "dimensions_labelled": [
+        {"market": "USA", "period": "2020 preliminary spec (S10)", "wheelbase_in": 97.2, "length_in": 172.5, "width_in": 73.0, "height_in": 50.9, "track_in": {"front": 62.8, "rear": 62.6}, "curb_weight_lb": 3397, "note": "Labelled preliminary by Toyota."},
+        {"market": "UK/EU", "period": "May 2022 press kit (S17)", "length_mm": 4379, "width_mm": 1854, "height_mm": 1292, "wheelbase_mm": 2470, "tread_mm": {"front": 1594, "rear": 1589}, "kerb_weight_kg_no_driver": {"2.0": 1395, "3.0": 1495}},
+        {"market": "Japan", "period": "Nov 2024 prototype spec (S7)", "length_mm": 4380, "width_mm": 1865, "height_mm": 1295, "wheelbase_mm": 2470, "note": "Partially upgraded prototype; width/height differ from UK kit — keep separate."}
+      ],
+      "highlights": [
+        "First global model developed by TOYOTA GAZOO Racing (S10)",
+        "FT-1 concept-inspired design, CALTY; double-bubble roof nod to 2000GT (S2/S10)",
+        "Golden ratio wheelbase/track 1.55 (EU press kit material, S17)",
+        "Launch Jan 2019 Detroit; Nürburgring development with Akio Toyoda (S10)"
+      ],
+      "special_editions": [
+        {"name": "Launch Edition", "market": "USA", "model_year": 2020, "base_trim": "3.0 Premium (A90 per S3)", "facts": ["Red mirror caps", "Carbon-fibre dash plaque with production number and Akio Toyoda signature (S3)"], "power": {"market_year_engine_trim": "USA 2020 3.0 Launch Edition 3.0L turbo I6", "value": "335 hp / 365 lb-ft (2020 US spec)", "source_id": "S10"}, "units": "UNAVAILABLE in fetched sources"},
+        {"name": "A91 Edition", "market": "USA", "model_year": 2021, "facts": ["Exclusive colours/styling, black wheels, red calipers, carbon accents (S3/S11)"], "power": {"market_year_engine_trim": "USA 2021 A91 Edition 3.0L turbo I6", "value": "382 hp / 368 lb-ft", "source_id": "S11/S3"}, "units": "1000 (S11 vehicle page)"},
+        {"name": "A91-CF Edition (A91-Carbon Fiber)", "market": "USA", "model_year": 2022, "facts": ["Carbon-fibre aero pack, forged matte-black wheels"], "power": {"market_year_engine_trim": "USA 2022 A91-CF 3.0L turbo I6", "value": "382 hp", "source_url": "https://pressroom.toyota.com/toyota-launches-exclusive-gr-supra-a91-cf-edition/"}, "units": "600"},
+        {"name": "A91-MT Edition", "market": "USA only", "model_year": 2023, "facts": ["6-speed iMT", "Matte White/Burnout and CU Later Gray", "Cognac leather interior", "Unique badge"], "power": {"market_year_engine_trim": "USA 2023 A91-MT 3.0L turbo I6", "value": "382 hp (engine spec per S12); torque 368 lb-ft per 2021+ spec (see conflict note)", "source_id": "S12"}, "units": "500 for US market, MY2023 only"},
+        {"name": "45th Anniversary Edition", "market": "USA", "model_year": 2024, "base_trim": "3.0 Premium", "facts": ["Mikan Blast or Absolute Zero", "Manually adjustable rear wing ~3 inches above decklid", "Matte-black 19-inch wheels", "Mikan Blast strut tower braces", "MT or AT choice"], "power": {"market_year_engine_trim": "USA 2024 45th Anniversary B58 3.0L turbo I6", "value": "382 hp / 368 lb-ft", "source_id": "S13"}, "units": "900 US (split evenly between the two colours)"},
+        {"name": "A90 Final Edition", "market": "Japan + Europe (global)", "period": "announced 2024-11-28, on sale spring 2025", "facts": ["6-speed manual only", "KW suspension 16 rebound / 12 compression", "Brembo 19-inch front brakes", "Wider Michelin Pilot Sport Cup 2 tyres", "Akrapovic titanium muffler", "RECARO Podium CF seats"], "power_eu_nov2024": {"market_year_engine_trim": "Europe A90 Final Edition 3.0L turbo I6 MT", "value": "435 DIN hp (320 kW) / 570 Nm, max 270 km/h", "source_id": "S9/S7"}, "power_japan_revised_mar2025": {"market_year_engine_trim": "Japan A90 Final Edition B58B30O1 MT", "value": "324 kW (441 PS) @6000 / 571 Nm @4500", "source_id": "S8", "note": "Revised from Nov 2024 world-premiere 320 kW (435 PS) / 570 Nm. Present as dated revision."}, "units": "300 worldwide (S7/S9); 150 in Japan (S8)"},
+        {"name": "MkV Final Edition", "market": "USA", "model_year": 2026, "facts": ["Larger Brembo discs", "Revised camber, bushings, braces, suspension", "Carbon-fibre ducktail spoiler, front arch flaps/spats", "Optional GT4 Style Pack from fall 2025 (Burnout/Undercover matte)"], "power": {"market_year_engine_trim": "USA 2026 MkV Final Edition 3.0L turbo I6", "value": "382 hp / 368 lb-ft (no power increase vs US 3.0)", "source_id": "S14"}, "units": "UNRESOLVED: S3 describes Final Edition as 1300-unit global tribute; S14 (US release) gives no unit count in fetched text; global A90 Final is 300 units. Do not merge A90 Final and MkV Final counts/specs."},
+        {"name": "Lightweight EVO (EU) / partially upgraded RZ (Japan)", "market": "Europe / Japan et al.", "period": "from spring 2025", "facts": ["Larger Brembo front brakes", "Revised suspension/camber/aero", "Ducktail carbon-fibre rear spoiler (partially upgraded spec)"], "power": {"note": "Japan partially-upgraded spec row in specifications (387 PS / 500 Nm). EU Lightweight EVO is the EU-named counterpart per S9; use market name."}, "source_id": "S7/S9"}
+      ],
+      "photos": [
+        {"view": "front right", "file_title": "File:2020 Toyota GR Supra 3.0 Turbo in Prominence Red, front right.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:2020_Toyota_GR_Supra_3.0_Turbo_in_Prominence_Red,_front_right.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/2020_Toyota_GR_Supra_3.0_Turbo_in_Prominence_Red%2C_front_right.jpg", "license": "CC BY-SA 4.0", "author": "Ethan Llamas"},
+        {"view": "front (Japan SZ-R)", "file_title": "File:Toyota Supra SZ-R (3BA-DB22-ZTRW) front.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:Toyota_Supra_SZ-R_(3BA-DB22-ZTRW)_front.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Toyota_Supra_SZ-R_%283BA-DB22-ZTRW%29_front.jpg", "license": "CC BY-SA 4.0", "author": "Tokumeigakarinoaoshima"},
+        {"view": "rear", "file_title": "File:Dülmen, Auto Bertels, Toyota GR Supra -- 2021 -- 9544.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Auto_Bertels,_Toyota_GR_Supra_--_2021_--_9544.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/D%C3%BClmen%2C_Auto_Bertels%2C_Toyota_GR_Supra_--_2021_--_9544.jpg", "license": "CC BY-SA 4.0", "author": "Dietmar Rabich", "note": "API description: rear view"},
+        {"view": "interior", "file_title": "File:The interior of Toyota GR Supra RZ (3BA-DB42-ZRRW).jpg", "file_page": "https://commons.wikimedia.org/wiki/File:The_interior_of_Toyota_GR_Supra_RZ_(3BA-DB42-ZRRW).jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/The_interior_of_Toyota_GR_Supra_RZ_%283BA-DB42-ZRRW%29.jpg", "license": "CC BY-SA 4.0", "author": "Tokumeigakarinoaoshima"},
+        {"view": "engine", "file_title": "File:B58Supra.jpg", "file_page": "https://commons.wikimedia.org/wiki/File:B58Supra.jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/B58Supra.jpg", "license": "CC BY-SA 4.0", "author": "Pixelatedfacealex", "note": "API description: USDM 2020 Supra B58B30M0 engine"},
+        {"view": "engine (alt, variant unspecified)", "file_title": "File:Toyota Supra Engine (53422232033).jpg", "file_page": "https://commons.wikimedia.org/wiki/File:Toyota_Supra_Engine_(53422232033).jpg", "direct_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Toyota_Supra_Engine_%2853422232033%29.jpg", "license": "CC BY 2.0", "author": "Thomas Vogt"}
+      ]
+    }
+  ],
+  "conflicts_and_limitations": [
+    "Year ranges differ by source/market (Japan production start vs US model year vs gen marketing range). Labelled ranges in generations[] must be used; do not use S3 ranges alone as production years.",
+    "Power units PS / hp (SAE) / DIN hp / bhp are not interchangeable; no conversions applied.",
+    "MK3 US Turbo: official retrospective 230 hp / 246 lb-ft (S2) vs secondary 1989+ split 232 hp / 254 lb-ft (W1). Both listed.",
+    "MK4 Turbo: US official 320 hp (S2) vs secondary export 321 hp / Europe 326 hp (W1). Label by market.",
+    "MK5 US 3.0 torque: spec releases 368 lb-ft vs one retrospective sentence printing 367 lb-ft. Flagged.",
+    "Final Editions: global A90 Final Edition (300 units, 435 PS Nov 2024 revised to 441 PS Japan Mar 2025, MT only, JP/EU) is a different package from US MkV Final Edition (382 hp, 2026 MY). Toyota.com 1300-unit global line (S3) does not reconcile with 300-unit global release (S7/S9) — unresolved, do not merge counts.",
+    "A90 Final EU Nov 2024: 435 DIN hp / 570 Nm / 270 km/h. Japan Mar 2025 revised: 441 PS / 571 Nm. Present chronologically.",
+    "Dimensions/weights differ by homologation market (esp. MK3 Japan width, MK5 widths). Only labelled rows are safe.",
+    "UNAVAILABLE items include: Mk1 official torque corroboration, Mk2 Europe official power, Mk3 UK NA absolute power, Mk4 Japan official torque, Mk5 production-start month, Mk5 Launch Edition unit count, most Mk1-Mk4 official dimensions.",
+    "Photos: existence/license/author confirmed via Commons API metadata this session; views from titles/descriptions, not visual inspection of every file. Master must visually verify orientation, generation-correctness and stock condition before publishing. Mk1/Mk2 interior+engine and Mk2 rear-specific, Mk3 interior: UNAVAILABLE in searches performed (Commons API HTTP 429 on follow-ups)."
+  ]
+}

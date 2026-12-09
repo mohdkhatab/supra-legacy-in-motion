@@ -1,0 +1,13 @@
+/* animations.css — marquees, kinetic type helpers, reveal states */
+.marquee{overflow:hidden;border-block:1px solid var(--divider);padding:1rem 0;background:var(--background-secondary)}
+.marquee-track{display:flex;gap:3rem;width:max-content;animation:marqueeMove 30s linear infinite}
+.marquee-track span{font-family:var(--font-display);font-style:italic;font-weight:800;font-size:1.5rem;text-transform:uppercase;color:transparent;-webkit-text-stroke:1px var(--muted);white-space:nowrap}
+.marquee-track span b{color:var(--racing-red);-webkit-text-stroke:0}
+@keyframes marqueeMove{to{transform:translateX(-50%)}}
+.char{display:inline-block;will-change:transform,opacity}
+.word-mask{display:inline-block;overflow:hidden;vertical-align:top}
+.word{display:inline-block}
+.stat-nums{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem}
+.stat{border-top:2px solid var(--primary);padding-top:1rem}
+.stat .n{font-family:var(--font-display);font-style:italic;font-weight:800;font-size:clamp(2rem,5vw,3.4rem);color:var(--foreground);line-height:1}
+.stat p{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:.4rem}
