@@ -37,8 +37,8 @@
 }
 @media (min-width:1025px){
   /* Reserve a channel for the fixed generation rail so it never covers text */
-  .wrap{width:min(92rem,calc(100% - 9rem))}
-  .hero-content{width:min(92rem,calc(100% - 9rem))}
+  .wrap{width:min(92rem,calc(100% - 13rem))}
+  .hero-content{width:min(92rem,calc(100% - 13rem))}
 }
 @media (min-width:2100px){
   .wrap{width:min(110rem,100% - 6rem)}

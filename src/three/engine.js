@@ -35,7 +35,7 @@ export class CarScene {
 
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer, powerPreference: 'high-performance' });
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    this.renderer.toneMappingExposure = 1.12;
+    this.renderer.toneMappingExposure = 1.02;
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
     this.renderer.shadowMap.enabled = true;
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -134,15 +134,10 @@ export class CarScene {
     s.add(ring);
     this._ring = ring;
 
-    // Visible strip-light softboxes (studio character; also appear in reflections)
-    const stripMat = new THREE.MeshBasicMaterial({ color: 0xf4f6f8 });
-    const mkStrip = (x, y, z, ry) => {
-      const m = new THREE.Mesh(new THREE.PlaneGeometry(7.5, 0.5), stripMat);
-      m.position.set(x, y, z); m.rotation.set(0, ry, 0); m.lookAt(0, 0.6, 0); s.add(m); return m;
-    };
-    this._strips = [mkStrip(-4.8, 4.9, -3.6, 0.6), mkStrip(4.8, 4.9, -3.6, -0.6)];
-    this._strips.forEach((s) => { s.visible = false; }); // env map provides reflections; visible planes only clutter frame edges
-    this._stripMat = stripMat;
+    // No visible strip meshes: the HDRI environment provides the reflections,
+    // and physical strip planes were visually clipping frame edges (verified in screenshots).
+    this._strips = [];
+    this._stripMat = new THREE.MeshBasicMaterial({ color: 0xf4f6f8 });
 
     // Headlight beams (toggled with material glow when supported)
     this._beams = new THREE.Group();
@@ -215,7 +210,7 @@ export class CarScene {
     for (const m of this.paintMats) {
       m.metalness = m.metalness ?? 0.8;
       m.roughness = m.roughness ?? 0.35;
-      m.envMapIntensity = 1.15;
+      m.envMapIntensity = 0.9;
       if ('clearcoat' in m) m.clearcoat = 1.0;
     }
     this.headlightMats = findHeadlightMaterials(all);
@@ -263,8 +258,13 @@ export class CarScene {
     this._floorMat.envMapIntensity = day ? 0.22 : 0.12;
   }
 
+  _radius() {
+    const a = this.camera.aspect || 1.6;
+    return this.baseRadius * (a < 0.9 ? 1.55 : a < 1.3 ? 1.22 : 1);
+  }
+
   cameraView(name) {
-    const R = this.baseRadius;
+    const R = this._radius();
     const views = {
       front:    { pos: V3(R, 1.5, 0),     tgt: V3(0, 0.55, 0) },
       rear:     { pos: V3(-R, 1.5, 0),    tgt: V3(0, 0.55, 0) },
@@ -285,7 +285,7 @@ export class CarScene {
 
   _poseForScroll(t) {
     // Keyframed cinematic pass: front 3/4 -> side profile -> rear 3/4 -> closer detail.
-    const R = this.baseRadius;
+    const R = this._radius();
     const keys = [
       { t: 0.0, pos: V3(R * 0.66, 1.55, R * 0.74) },
       { t: 0.35, pos: V3(0.4, 1.25, R * 1.02) },
@@ -312,7 +312,7 @@ export class CarScene {
     this.renderer.setSize(w, h, false);
     this.camera.aspect = w / h;
     // Portrait phones: widen framing so the car is never clipped.
-    this.camera.fov = this.camera.aspect < 0.85 ? 52 : this.camera.aspect < 1.25 ? 44 : 38;
+    this.camera.fov = this.camera.aspect < 0.85 ? 64 : this.camera.aspect < 1.25 ? 48 : 38;
     this.camera.updateProjectionMatrix();
   }
 

@@ -24,8 +24,8 @@ export function findHeadlightMaterials(materials) {
 }
 
 const FINISHES = {
-  glossy:   { metalnessMul: 1.0,  roughnessMul: 0.85, clearcoat: 1.0,  envMapIntensity: 1.15 },
-  metallic: { metalnessMul: 1.15, roughnessMul: 0.9,  clearcoat: 1.0,  envMapIntensity: 1.35 },
+  glossy:   { metalnessMul: 1.0,  roughnessMul: 1.0,  clearcoat: 1.0,  envMapIntensity: 0.95 },
+  metallic: { metalnessMul: 1.15, roughnessMul: 0.95, clearcoat: 1.0,  envMapIntensity: 1.1 },
   matte:    { metalnessMul: 0.45, roughnessMul: 1.9,  clearcoat: 0.12, envMapIntensity: 0.55 },
 };
 

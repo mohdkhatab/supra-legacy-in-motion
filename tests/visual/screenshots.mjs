@@ -109,8 +109,8 @@ try {
     await srPage.waitForFunction(() => document.getElementById('showroomLoading')?.hidden || !document.getElementById('showroomLoading'), null, { timeout: 120000 }).catch(() => {});
     await srPage.waitForTimeout(3000);
     await shootViewport(srPage, 'showroomStage', 'desktop-showroom-model');
-    await srPage.click('#modelSeg button[data-model-gen="mk5"]').catch(() => {});
-    await srPage.waitForFunction(() => document.getElementById('showroomLoading')?.hidden, null, { timeout: 120000 }).catch(() => {});
+    await srPage.evaluate(() => document.querySelector('#modelSeg button[data-model-gen="mk5"]')?.click());
+    await srPage.waitForFunction(() => (document.getElementById('showroomModelLabel')?.textContent || '').includes('MK5') && document.getElementById('showroomLoading')?.hidden, null, { timeout: 180000 }).catch(() => {});
     await srPage.waitForTimeout(3000);
     await shootViewport(srPage, 'showroomStage', 'desktop-showroom-mk5');
     await srPage.close();
