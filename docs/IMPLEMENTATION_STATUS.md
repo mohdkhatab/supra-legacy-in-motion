@@ -20,7 +20,7 @@ Updated incrementally by Agent 01. Honest state only — items are marked done o
 
 ## Hosting
 - GitHub repo (public): https://github.com/mohdkhatab/supra-legacy-in-motion (`main` = source, `gh-pages` = production build). `vercel.json` committed; Vercel imports the repo directly.
-- Vercel temporary deployment (anonymous, claimed via claim URL): https://sonic-crystal-yb1u3m4.tmp.now — verified HTTP 200 for index, fonts and GLB assets at deploy time. Temporary deployments expire after 60 minutes unless claimed by signing in at the claim URL provided at deploy time; claim it to make it permanent under a free Vercel account.
+- Vercel temporary deployment (anonymous; expires 60 minutes after deploy unless claimed): https://fast-orbit-bern10x.tmp.now — verified HTTP 200 for index, fonts, images and both GLBs at deploy time. Claim URL was issued at deploy time (see final report to owner); claiming with a free Vercel account makes it permanent. Expired anonymous identities are reset by deleting the gitignored `.vercel/` directory before redeploying with `--temporary`.
 - GitHub Pages is built and enabled, but the account-level custom domain `stackio.me` (user-site CNAME; its DNS does not point to GitHub Pages) forces project pages to redirect to `stackio.me/<repo>/` which 404s. Removing that CNAME from the user-site Pages settings restores the working `mohdkhatab.github.io/supra-legacy-in-motion/` URL. Not changed without owner instruction.
 
 ## Known limitations (honest)
