@@ -16,7 +16,7 @@ Real subagents were available (`general` type) and were launched in parallel at 
 | 10 | Mobile experience | Master-executed | styles/responsive.css, engine resize/quality | Implemented, tested via screenshots |
 | 11 | Performance | Master-executed | quality-manager, glTF optimisation | Implemented (models 3.0/6.3 MB) |
 | 12 | Automated testing | Master-executed scripts | tests/*, artifacts/reports/* | See IMPLEMENTATION_STATUS |
-| 13 | Visual quality | Independent subagent review of captured screenshots | docs/QUALITY_REPORT.md | Pending screenshot capture |
+| 13 | Visual quality | **Subagent (independent)** | docs/QUALITY_REPORT.md | Complete — all 4 release blockers fixed + recaptured (addendum in report) |
 | 14 | SEO/release | Master-executed | index.html meta/JSON-LD, robots/sitemap, README | Implemented |
 
 ## Reports format (per agent)
